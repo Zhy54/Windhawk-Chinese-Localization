@@ -6,9 +6,9 @@ This fork documents my Chinese localization work for [Windhawk](https://github.c
 
 ## Simplified Chinese / 简体中文
 
-[Upstream PR](https://github.com/ramensoftware/windhawk-translate/pulls?q=is%3Apr+author%3AZhy54+head%3Azh-cn-overhaul) · [Revised zh-CN.yml](https://github.com/Zhy54/Windhawk-Chinese-Localization/blob/5775c0504836741dfe7199409a54d3619e91552b/zh-CN.yml) · [Translation baseline](https://github.com/ramensoftware/windhawk-translate/tree/7fd5e1b9e5a491aa1de847cd217e4ae1106e30b9)
+[Upstream PR](https://github.com/ramensoftware/windhawk-translate/pull/129) · [Revised zh-CN.yml](https://github.com/Zhy54/Windhawk-Chinese-Localization/blob/5775c0504836741dfe7199409a54d3619e91552b/zh-CN.yml) · [Translation baseline](https://github.com/ramensoftware/windhawk-translate/tree/7fd5e1b9e5a491aa1de847cd217e4ae1106e30b9)
 
-[上游 PR](https://github.com/ramensoftware/windhawk-translate/pulls?q=is%3Apr+author%3AZhy54+head%3Azh-cn-overhaul) · [修订后的 zh-CN.yml](https://github.com/Zhy54/Windhawk-Chinese-Localization/blob/5775c0504836741dfe7199409a54d3619e91552b/zh-CN.yml) · [翻译基线](https://github.com/ramensoftware/windhawk-translate/tree/7fd5e1b9e5a491aa1de847cd217e4ae1106e30b9)
+[上游 PR](https://github.com/ramensoftware/windhawk-translate/pull/129) · [修订后的 zh-CN.yml](https://github.com/Zhy54/Windhawk-Chinese-Localization/blob/5775c0504836741dfe7199409a54d3619e91552b/zh-CN.yml) · [翻译基线](https://github.com/ramensoftware/windhawk-translate/tree/7fd5e1b9e5a491aa1de847cd217e4ae1106e30b9)
 
 Of 665 entries, 321 are unchanged, 291 revised and 53 newly translated. The revised file is on `zh-cn-overhaul`. The language files on `main` retain their upstream values.
 

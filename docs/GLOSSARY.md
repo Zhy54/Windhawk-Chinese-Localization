@@ -1,8 +1,8 @@
 # Windhawk 简中术语表 / Simplified Chinese glossary
 
-[返回 PR 正文](https://github.com/ramensoftware/windhawk-translate/pulls?q=is%3Apr+author%3AZhy54+head%3Azh-cn-overhaul) · [术语](GLOSSARY.md) · [规范](STYLE-GUIDE.md) · [理由](REVISION-REPORT.md) · [明细](CHANGELOG.md) · [核验](QA.md)
+[返回 PR 正文](https://github.com/ramensoftware/windhawk-translate/pull/129) · [术语](GLOSSARY.md) · [规范](STYLE-GUIDE.md) · [理由](REVISION-REPORT.md) · [明细](CHANGELOG.md) · [核验](QA.md)
 
-[Back to PR](https://github.com/ramensoftware/windhawk-translate/pulls?q=is%3Apr+author%3AZhy54+head%3Azh-cn-overhaul) · [Glossary](GLOSSARY.md) · [Style](STYLE-GUIDE.md) · [Rationale](REVISION-REPORT.md) · [Changes](CHANGELOG.md) · [QA](QA.md)
+[Back to PR](https://github.com/ramensoftware/windhawk-translate/pull/129) · [Glossary](GLOSSARY.md) · [Style](STYLE-GUIDE.md) · [Rationale](REVISION-REPORT.md) · [Changes](CHANGELOG.md) · [QA](QA.md)
 
 适用于 2.0 Beta 1。实例按英文和简中原样列出。参看[创建副本](REVISION-REPORT.md#r120)和[账号验证](REVISION-REPORT.md#r594)的选词依据。
 
@@ -108,6 +108,6 @@ For 2.0 Beta 1. Examples reproduce the English and Chinese strings. See the reas
 | Issue · GitHub | Issue | `Share your experience with the mod to help others decide whether to install it. Found a bug or have an idea for a feature? Please <0>open an issue on GitHub</0> instead.`<br>`分享您使用此模组的体验，帮助他人决定是否安装。发现问题或有功能建议？请改为<0>在 GitHub 上提交 Issue</0>。` | 保留平台用语，方便找到 Issues 入口。<br>Retain the platform term to help users find the Issues tab. |
 | Issue · troubleshooting | 问题 | `Can be useful for troubleshooting issues with the mod.`<br>`可用于排查模组问题。` | 指模组运行中遇到的问题。<br>A problem encountered while running a mod. |
 
-[返回 PR 正文](https://github.com/ramensoftware/windhawk-translate/pulls?q=is%3Apr+author%3AZhy54+head%3Azh-cn-overhaul) · [术语](GLOSSARY.md) · [规范](STYLE-GUIDE.md) · [理由](REVISION-REPORT.md) · [明细](CHANGELOG.md) · [核验](QA.md)
+[返回 PR 正文](https://github.com/ramensoftware/windhawk-translate/pull/129) · [术语](GLOSSARY.md) · [规范](STYLE-GUIDE.md) · [理由](REVISION-REPORT.md) · [明细](CHANGELOG.md) · [核验](QA.md)
 
-[Back to PR](https://github.com/ramensoftware/windhawk-translate/pulls?q=is%3Apr+author%3AZhy54+head%3Azh-cn-overhaul) · [Glossary](GLOSSARY.md) · [Style](STYLE-GUIDE.md) · [Rationale](REVISION-REPORT.md) · [Changes](CHANGELOG.md) · [QA](QA.md)
+[Back to PR](https://github.com/ramensoftware/windhawk-translate/pull/129) · [Glossary](GLOSSARY.md) · [Style](STYLE-GUIDE.md) · [Rationale](REVISION-REPORT.md) · [Changes](CHANGELOG.md) · [QA](QA.md)
