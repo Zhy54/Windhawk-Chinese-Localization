@@ -6,14 +6,14 @@
 
 [Back to PR](https://github.com/ramensoftware/windhawk-translate/pull/129) · [Glossary](GLOSSARY.md) · [Style](STYLE-GUIDE.md) · [Rationale](REVISION-REPORT.md) · [Changes](CHANGELOG.md) · [QA](QA.md)
 
-相对[基线](https://github.com/ramensoftware/windhawk-translate/tree/7fd5e1b9e5a491aa1de847cd217e4ae1106e30b9)，665 条中保留 321 条，修订 291 条，补译 53 条。下列 344 条按文件顺序排列。∅ 表示原译为空。剩余时间后缀保留开头的空格。
+相对[基线](https://github.com/ramensoftware/windhawk-translate/tree/7fd5e1b9e5a491aa1de847cd217e4ae1106e30b9)，665 条中保留 322 条，修订 290 条，补译 53 条。下列 343 条按文件顺序排列。∅ 表示原译为空。剩余时间后缀保留开头的空格。
 
-Of 665 [baseline entries](https://github.com/ramensoftware/windhawk-translate/tree/7fd5e1b9e5a491aa1de847cd217e4ae1106e30b9), 321 are unchanged, 291 revised and 53 newly translated. The 344 changes follow file order. ∅ marks an empty translation. The remaining-time suffix keeps its leading space.
+Of 665 [baseline entries](https://github.com/ramensoftware/windhawk-translate/tree/7fd5e1b9e5a491aa1de847cd217e4ae1106e30b9), 322 are unchanged, 290 revised and 53 newly translated. The 343 changes follow file order. ∅ marks an empty translation. The remaining-time suffix keeps its leading space.
 
 | 分区 / Area | 修订 / Revised | 补译 / Filled | 保留 / Kept |
 |---|---:|---:|---:|
 | [安装与卸载](#sec-1) / [Installer](#sec-1) | 31 | 0 | 4 |
-| [托盘与工具箱](#sec-2) / [Tray and toolkit](#sec-2) | 34 | 0 | 7 |
+| [托盘与工具箱](#sec-2) / [Tray and toolkit](#sec-2) | 33 | 0 | 8 |
 | [通用操作与日志](#sec-3) / [Common actions and logs](#sec-3) | 12 | 0 | 22 |
 | [模组操作](#sec-4) / [Mod actions](#sec-4) | 7 | 1 | 12 |
 | [评价与回复](#sec-5) / [Reviews and replies](#sec-5) | 18 | 0 | 24 |
@@ -37,7 +37,7 @@ Of 665 [baseline entries](https://github.com/ramensoftware/windhawk-translate/tr
 | [安装与开发](#sec-23) / [Installation and development](#sec-23) | 7 | 4 | 11 |
 | [安全模式与编辑器](#sec-24) / [Safe mode and editor](#sec-24) | 9 | 0 | 10 |
 | [网站](#sec-25) / [Website](#sec-25) | 15 | 0 | 23 |
-| **合计 / Total** | **291** | **53** | **321** |
+| **合计 / Total** | **290** | **53** | **322** |
 
 <a id="sec-1"></a>
 
@@ -103,7 +103,6 @@ Of 665 [baseline entries](https://github.com/ramensoftware/windhawk-translate/tr
 | <a id="k56"></a>`tray.TASKDLG_COLUMN_STATUS`<br>`Status` | `当前状态`<br>→ `状态` | 状态栏标题省去多余的“当前”。<br>Shorten “current status” to “status”. |
 | <a id="k57"></a>`tray.TASKDLG_STATUS_PENDING`<br>`Pending...` | `等待中...`<br>→ `等待中…` | 三个句点统一为紧凑的单个省略号。<br>Replace three periods with one compact ellipsis. |
 | <a id="k58"></a>`tray.TASKDLG_STATUS_LOADING`<br>`Loading...` | `加载中...`<br>→ `正在加载…` | 统一进行状态为“正在…”并使用单个省略号。<br>Use a consistent in-progress verb and a single ellipsis. |
-| <a id="k60"></a>`tray.TASKDLG_STATUS_UNLOADED`<br>`Unloaded` | `未加载`<br>→ `已卸载` | 区分已卸载与从未加载。<br>Distinguish “unloaded” from “not loaded”. |
 | <a id="k61"></a>`tray.TASKDLG_TASK_INITIALIZING`<br>`Initializing...` | `初始化中...`<br>→ `正在初始化…` | 统一进行状态为“正在…”并使用单个省略号。<br>Use a consistent in-progress verb and a single ellipsis. |
 | <a id="k62"></a>`tray.TASKDLG_TASK_LOADING_SYMBOLS`<br>`Loading symbols...` | `加载符号中...`<br>→ `正在加载符号…` | 统一进行状态为“正在…”并使用单个省略号。<br>Use a consistent in-progress verb and a single ellipsis. |
 | <a id="k63"></a>`tray.TASKDLG_TASK_WAITING_FOR_SYMBOLS`<br>`Waiting for symbols...` | `等待符号中...`<br>→ `正在等待符号…` | 统一进行状态为“正在…”并使用单个省略号。<br>Use a consistent in-progress verb and a single ellipsis. |
@@ -180,7 +179,7 @@ Of 665 [baseline entries](https://github.com/ramensoftware/windhawk-translate/tr
 | <a id="k159"></a>`app.mod.reviews.form.review.posted`<br>`Thanks - your review will appear once it has been reviewed` | `感谢你的评价，审核通过后将公开显示`<br>→ `感谢您的评价！评价将在审核通过后显示` | 统一使用“您”，明确提示面向当前用户。<br>Use consistent polite address for the current user. |
 | <a id="k162"></a>`app.mod.reviews.form.review.contentTooShort`<br>`Please add more details to make the review more helpful, or instead rate the mod or vote for a review you agree with` | `请补充使用细节，也可以给模组评分，或为你认同的评价投票`<br>→ `请补充细节，让评价更有帮助。您也可以直接为模组评分，或为您认同的评价投票。` | 先说明补充细节的用途，再列其他操作。<br>Explain why details help before listing alternative actions. |
 | <a id="k164"></a>`app.mod.reviews.form.review.contentInvalid`<br>`The review contains characters that cannot be posted` | `评价包含无法发布的字符`<br>→ `评价中含有不允许发布的字符` | 说明字符受发布规则限制。<br>Identify characters disallowed by posting rules. |
-| <a id="k166"></a>`app.mod.reviews.form.reply.version`<br>`Replying with version {{version}} installed` | `使用已安装的版本 {{version}} 回复`<br>→ `当前已安装的版本：{{version}}` | 从“使用已安装的版本回复”改为标明当前安装版本，避免读成命令。<br>Replace “reply using the installed version” with a label identifying the currently installed version. |
+| <a id="k166"></a>`app.mod.reviews.form.reply.version`<br>`Replying with version {{version}} installed` | `使用已安装的版本 {{version}} 回复`<br>→ `回复将附带当前安装的版本号：{{version}}` | 写明回复会附带回复者当前安装的版本号，避免把它当成原评价的版本。<br>The reply includes the replier’s currently installed version, which may differ from the version reviewed. |
 | <a id="k167"></a>`app.mod.reviews.form.reply.posted`<br>`Thanks - your reply will appear once it has been reviewed` | `感谢你的回复，审核通过后将公开显示`<br>→ `感谢您的回复！回复将在审核通过后显示` | 统一使用“您”，明确提示面向当前用户。<br>Use consistent polite address for the current user. |
 | <a id="k170"></a>`app.mod.reviews.form.reply.contentTooShort`<br>`Please add more details to make the reply more helpful, or instead vote for the review if you agree with it` | `请补充回复内容。如果你认同这条评价，也可以为它投票`<br>→ `请补充细节，让回复更有帮助。如果您认同这条评价，也可以直接为它投票。` | 先说明补充细节的用途，再列其他操作。<br>Explain why details help before listing alternative actions. |
 | <a id="k172"></a>`app.mod.reviews.form.reply.contentInvalid`<br>`The reply contains characters that cannot be posted` | `回复包含无法发布的字符`<br>→ `回复中含有不允许发布的字符` | 说明字符受发布规则限制。<br>Identify characters disallowed by posting rules. |
@@ -273,8 +272,8 @@ Of 665 [baseline entries](https://github.com/ramensoftware/windhawk-translate/tr
 | <a id="k266"></a>`app.modDetails.settings.yamlExpectedNumberBetween`<br>`number between {{min}} and {{max}}` | ∅<br>→ `{{min}} 到 {{max}} 之间的数值` | 保留上下限，区分整数与一般数值。<br>Give both bounds and distinguish integers from numbers. |
 | <a id="k267"></a>`app.modDetails.settings.yamlExpectedNumberAtLeast`<br>`number at least {{min}}` | ∅<br>→ `不小于 {{min}} 的数值` | 明确最小值本身可以取到。<br>Include the lower endpoint explicitly. |
 | <a id="k268"></a>`app.modDetails.settings.yamlExpectedNumberAtMost`<br>`number at most {{max}}` | ∅<br>→ `不大于 {{max}} 的数值` | 明确最大值本身可以取到。<br>Include the upper endpoint explicitly. |
-| <a id="k269"></a>`app.modDetails.settings.yamlExpectedColor`<br>`empty or a {{layout}} color` | ∅<br>→ `空值或 {{layout}} 格式的颜色值` | 补齐允许留空的条件和非空时的格式要求。<br>Supply both the empty option and the format for a supplied value. |
-| <a id="k270"></a>`app.modDetails.settings.yamlExpectedPath`<br>`empty or an absolute path` | ∅<br>→ `空值或绝对路径` | 补齐允许留空的条件和非空时的格式要求。<br>Supply both the empty option and the format for a supplied value. |
+| <a id="k269"></a>`app.modDetails.settings.yamlExpectedColor`<br>`empty or a {{layout}} color` | ∅<br>→ `空字符串（""）或 {{layout}} 格式的颜色值` | YAML 中留空会得到 null，清除颜色要写空字符串（""）。<br>A blank YAML value produces null. Use an empty string ("") to clear the color. |
+| <a id="k270"></a>`app.modDetails.settings.yamlExpectedPath`<br>`empty or an absolute path` | ∅<br>→ `空字符串（""）或绝对路径` | YAML 中留空会得到 null，清除路径要写空字符串（""）。<br>A blank YAML value produces null. Use an empty string ("") to clear the path. |
 | <a id="k271"></a>`app.modDetails.settings.unsavedChangesTitle`<br>`Unsaved settings` | `未保存的设置`<br>→ `设置尚未保存` | 先提示设置尚未保存，再由用户决定操作。<br>Present unsaved settings as the current state before a decision. |
 | <a id="k272"></a>`app.modDetails.settings.unsavedChangesMessage`<br>`You have unsaved settings changes. Are you sure you want to discard them?` | `您有未保存的设置更改。确定要放弃它们吗？`<br>→ `设置更改尚未保存。确定要放弃这些更改吗？` | 先提示设置尚未保存，再由用户决定操作。<br>Present unsaved settings as the current state before a decision. |
 | <a id="k275"></a>`app.modDetails.settings.readOnlyPreview`<br>`This is a preview of the mod's settings. Install the mod to configure settings.` | `正在预览模组设置，安装模组以进行配置。`<br>→ `此处仅供预览模组设置。安装模组后即可修改设置。` | 把预览限制与安装后的操作分开。<br>Separate preview limitations from actions after installation. |
@@ -520,7 +519,7 @@ Of 665 [baseline entries](https://github.com/ramensoftware/windhawk-translate/tr
 | <a id="k545"></a>`app.settings.userData.import.network.source`<br>`The import requires an internet connection for downloading mod source code` | `导入需要联网下载模组源码`<br>→ `导入需要联网下载模组源代码` | 将“源码”统一为“源代码”，下载对象不变。<br>Use the full Chinese term for source code. The download is unchanged. |
 | <a id="k546"></a>`app.settings.userData.import.network.precompiled`<br>`The import requires an internet connection for downloading precompiled mod binaries` | `导入需要联网下载预编译的模组文件`<br>→ `导入需要联网下载预编译的模组二进制文件` | 将“预编译的模组文件”明确为二进制文件。<br>Identify the precompiled mod files specifically as binaries. |
 | <a id="k547"></a>`app.settings.userData.import.network.sourceAndPrecompiled`<br>`The import requires an internet connection for downloading mod source code and precompiled mod binaries` | `导入需要联网下载模组源码和预编译的模组文件`<br>→ `导入需要联网下载模组源代码和预编译的模组二进制文件` | 将“预编译的模组文件”明确为二进制文件。<br>Identify the precompiled mod files specifically as binaries. |
-| <a id="k562"></a>`app.settings.userData.import.abortedSubtitle`<br>`The import was canceled after {{done}} of {{total}} mods. The rest were not imported. Anything already installed was kept.` | `导入在处理完 {{done}} 个模组后取消，共 {{total}} 个。其余模组未导入，已安装的内容予以保留。`<br>→ `导入已取消，已处理 {{done}} 个模组，共 {{total}} 个。其余模组未导入，已安装的模组均已保留。` | 先说明取消，以已处理数表达进度。<br>Lead with cancellation and report how many mods were processed. |
+| <a id="k562"></a>`app.settings.userData.import.abortedSubtitle`<br>`The import was canceled after {{done}} of {{total}} mods. The rest were not imported. Anything already installed was kept.` | `导入在处理完 {{done}} 个模组后取消，共 {{total}} 个。其余模组未导入，已安装的内容予以保留。`<br>→ `导入已取消，已处理 {{done}} 个模组，共 {{total}} 个。其余模组未导入。导入中断不会撤销已完成的安装和覆盖操作。` | “已处理”包含跳过和失败的项目。明确取消不会撤销已完成的安装和覆盖。<br>The count includes skipped and failed items. Cancellation does not undo completed installs or overwrites. |
 | <a id="k564"></a>`app.settings.userData.import.failedSubtitle`<br>`The import could not be completed. See the error for details.` | `无法完成导入，请查看错误详情。`<br>→ `无法完成导入。请查看错误详情。` | 将失败结果和查看错误的操作拆成两句。<br>Separate the failure and the instruction to check the error into two sentences. |
 
 [回目录](#index) · [Index](#index)

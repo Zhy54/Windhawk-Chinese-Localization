@@ -29,21 +29,24 @@ I reviewed all 665 Chinese strings individually and checked selected controls ag
 | 区域 / Area | 原样 / Unchanged | 修订 / Revised | 补译 / Filled | 总数 / Total |
 |---|---:|---:|---:|---:|
 | 安装程序 / Installer | 4 | 31 | 0 | 35 |
-| 托盘和原生窗口 / Tray and native windows | 7 | 34 | 0 | 41 |
+| 托盘和原生窗口 / Tray and native windows | 8 | 33 | 0 | 41 |
 | 应用界面，不含网站 / App UI excluding website | 287 | 211 | 53 | 551 |
 | 网站 / Website | 23 | 15 | 0 | 38 |
-| **总计 / Total** | **321** | **291** | **53** | **665** |
+| **总计 / Total** | **322** | **290** | **53** | **665** |
 
 ## 实机验证计划 / In-app test plan
 
 | 场景 / Scenario | 中文 | English |
 |---|---|---|
 | 安装 / Setup | 在安装、维护、降级和卸载各页核对 R、U、D 等键只触发预期操作。下载大小、速度与剩余时间拼接正常。 | On setup, maintenance, downgrade and uninstall pages, check that R, U, D and other keys trigger only the intended action. Verify size, speed and remaining time join correctly. |
+| 加载状态 / Load status | 对照从未加载与已从进程中卸载的模组，两种情况均应显示“未加载”。 | Compare a mod that never loaded with one unloaded from a process. Both should show “未加载” (not loaded). |
+| 颜色与路径 / Color and path | 清空普通输入框。在 YAML 中分别测试空字符串 `""` 和冒号后留空，确认前者有效，后者报错。 | Clear the regular fields. In YAML, verify that the empty string `""` is accepted and a blank value after the colon is rejected. |
+| 回复 / Replies | 让当前安装版本与原评价版本不同，核对回复表单显示和提交的都是当前安装版本。 | Use an installed version different from the one reviewed. Verify the reply form shows and sends the installed version. |
 | 工具箱 / Toolkit | 分别操作自动显示和 `Ctrl+Win+W` 两项，核对各自的触发条件与窗口标题。 | Test automatic display and `Ctrl+Win+W` separately. Check each trigger and the window title. |
 | 搜索 / Search | 在窄窗口和小字号下确认 `「/」` 清晰且未截断。按斜杠后焦点进入搜索框，提示切换。 | At narrow widths and small font sizes, verify that `「/」` is legible and unclipped. Pressing slash should focus the field and switch the hint. |
 | 快捷键 / Shortcuts | 分别测试已有值无法解析、开始记录失败、主动取消。仅开始记录失败时应引导手动输入。 | Test an unparseable saved value, failure to start capture and deliberate cancellation. Only failure to start capture should prompt manual input. |
 | 外部模组 / External mods | 连读显示开关、确认框和安装提示。核对换行、按钮、链接范围及“已验证”和“可信”的区别。 | Read the display switch, confirmation and install prompt together. Check wrapping, buttons, link boundaries and the distinction between verified and trusted. |
-| 导入 / Import | 用隔离数据核实已安装模组勾选项取备份值、未勾选项恢复默认值。核对取消时的进度摘要。 | With disposable data for an installed mod, verify checked parts take backup values and unchecked parts reset to defaults. Check the progress summary on cancellation. |
+| 导入 / Import | 用隔离数据核实已安装模组勾选项取备份值、未勾选项恢复默认值。中途取消，核对进度摘要和已完成的安装及覆盖是否仍然生效。 | With disposable data for an installed mod, verify checked parts take backup values and unchecked parts reset to defaults. Cancel partway through. Check the progress summary and verify that completed installs and overwrites still stand. |
 | 入口 / Links | 核对网站和应用的翻译入口同名，标签和标点各自正确。 | Verify matching translation link labels on the website and in the app, with correct tags and punctuation in each. |
 
 <a id="source"></a>

@@ -96,6 +96,8 @@ For 2.0 Beta 1. Examples reproduce the English and Chinese strings. See the reas
 
 | English | 简中 | 实例 / Example | 用法与理由 / Use and rationale |
 |---|---|---|---|
+| empty · form | 留空 | `Enter an absolute path, or leave it empty`<br>`请输入绝对路径，或留空` | 普通输入框可直接清空。<br>Clear the regular input field directly. |
+| empty · YAML | 空字符串（""） | `empty or an absolute path`<br>`空字符串（""）或绝对路径` | `path:` 会得到 `null`。用 `path: ""` 清空路径，颜色设置同理。<br>`path:` produces `null`. Use `path: ""` to clear the path. The same rule applies to colors. |
 | Name · reviews | 署名 | `Name`<br>`署名` | 评价上公开显示的名字。必填和过长提示同用“署名”。<br>A public byline. Required-field and length messages repeat the same term. |
 | Name · groups | 名称 | `Group name`<br>`分组名称` | 指对象名称，可据此判断重名。<br>A group identifier used to detect duplicates. |
 | Review · feedback | 评价 | `Write a review`<br>`写评价` | 用户发表使用感受。<br>A user shares their experience. |

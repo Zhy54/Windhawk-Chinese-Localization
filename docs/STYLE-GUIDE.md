@@ -20,7 +20,7 @@ These conventions apply to the 2.0 Beta 1 Simplified Chinese revision. See the [
 
 | 中文 | English |
 |---|---|
-| 按钮写操作，状态写结果，确认框写决定及后果。例如“移除模组”“已卸载”“确定要移除此模组吗？” | Use actions on buttons, results in status text and decisions with consequences in confirmations. Examples include “Remove mod”, “Unloaded” and “Are you sure you want to remove this mod?” |
+| 按钮写操作，状态写当前情况，确认框写决定及后果。例如“移除模组”“未加载”“确定要移除此模组吗？” | Use actions on buttons, the current state in status text and decisions with consequences in confirmations. Examples include “Remove mod”, “Unloaded” (未加载, currently not loaded) and “Are you sure you want to remove this mod?” |
 | 标题和说明连读。“始终在本地编译模组”概括开关作用，服务器上有预编译文件时的默认行为放在说明中。若标题单独出现，先核对界面。 | Read the label and description together. “Always compile mods locally” names the action. The description explains the default when precompiled files are available. Verify the layout if the label appears alone. |
 | 并排检查相邻的否定选项。“不自动显示工具箱”控制窗口何时出现，“禁用工具箱快捷键”控制按键注册。分别核对开启后的效果。 | Check neighboring negative switches together. “Don’t automatically show the toolkit” controls when the window appears. “Disable the toolkit shortcut” controls registration. Verify what enabling each switch does. |
 

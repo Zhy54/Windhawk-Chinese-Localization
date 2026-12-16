@@ -30,6 +30,8 @@ Examples are grouped by reason. Each example includes the full English source an
 - [调整信息顺序](#r195) / [Changing information order](#r195)
 - [并列呈现操作后果](#r520) / [Presenting consequences in parallel](#r520)
 - [补齐缺失的风险提示](#r467) / [Supplying a missing warning](#r467)
+- [说明随回复提交的信息](#r166) / [Identifying what a reply includes](#r166)
+- [明确取消操作的影响](#r562) / [Clarifying the effect of cancellation](#r562)
 
 <a id="r11"></a>
 
@@ -390,6 +392,42 @@ Both translations mention defaults. The revision gives the installation status i
 显示外部模组的确认框先说明权限，再由用户判断是否安装。“请勿”保留原文的限制语气。 [逐键对照](CHANGELOG.md#k467) · [Confirmation](https://github.com/ramensoftware/windhawk/blob/929b711c063b7b976b3e1727bde30dd34823e68c/src/windhawk-frontend/apps/windhawk-frontend/src/app/panel/settings/ShowExternalMods.tsx#L35-L51)
 
 The confirmation first explains privileges and leaves the installation decision to the user. The direct warning preserves the force of “Install only”. [Change entry](CHANGELOG.md#k467) · [Confirmation](https://github.com/ramensoftware/windhawk/blob/929b711c063b7b976b3e1727bde30dd34823e68c/src/windhawk-frontend/apps/windhawk-frontend/src/app/panel/settings/ShowExternalMods.tsx#L35-L51)
+
+<a id="r166"></a>
+
+## 说明随回复提交的信息 / Identifying what a reply includes
+
+`app.mod.reviews.form.reply.version`
+
+| 项目 / Item | 文本 / Text |
+|---|---|
+| 英文 / Source | `Replying with version {{version}} installed` |
+| 原简中 / Before | `使用已安装的版本 {{version}} 回复` |
+| 原意英释 / Old meaning | Reply using installed version {{version}}. |
+| 修订 / After | `回复将附带当前安装的版本号：{{version}}` |
+| 新意英释 / New meaning | Your reply will include the currently installed version number: {{version}}. |
+
+原译容易读成操作指令。回复表单会一并提交版本号。“当前”说明这是回复者现在安装的版本，可能与原评价所针对的版本不同。 [逐键对照](CHANGELOG.md#k166) · [ModReviewForm](https://github.com/ramensoftware/windhawk/blob/929b711c063b7b976b3e1727bde30dd34823e68c/src/windhawk-frontend/apps/windhawk-frontend/src/app/panel/shared/reviews/ModReviewForm.tsx#L186-L198)
+
+The old wording reads like an instruction. The form sends the version number with the reply. “Currently” identifies the version installed by the person replying, which can differ from the version reviewed. [Change entry](CHANGELOG.md#k166) · [ModReviewForm](https://github.com/ramensoftware/windhawk/blob/929b711c063b7b976b3e1727bde30dd34823e68c/src/windhawk-frontend/apps/windhawk-frontend/src/app/panel/shared/reviews/ModReviewForm.tsx#L186-L198)
+
+<a id="r562"></a>
+
+## 明确取消操作的影响 / Clarifying the effect of cancellation
+
+`app.settings.userData.import.abortedSubtitle`
+
+| 项目 / Item | 文本 / Text |
+|---|---|
+| 英文 / Source | `The import was canceled after {{done}} of {{total}} mods. The rest were not imported. Anything already installed was kept.` |
+| 原简中 / Before | `导入在处理完 {{done}} 个模组后取消，共 {{total}} 个。其余模组未导入，已安装的内容予以保留。` |
+| 原意英释 / Old meaning | Import canceled after processing {{done}} of {{total}} mods. The rest were not imported. Already installed content was kept. |
+| 修订 / After | `导入已取消，已处理 {{done}} 个模组，共 {{total}} 个。其余模组未导入。导入中断不会撤销已完成的安装和覆盖操作。` |
+| 新意英释 / New meaning | Import canceled. Processed {{done}} of {{total}} mods. The rest were not imported. Stopping the import does not undo completed installations or overwrites. |
+
+“已安装的内容予以保留”容易让人以为原有设置没有变动。导入可能覆盖已有模组的设置，因此译文明说取消不会撤销已完成的操作。进度用“已处理”，包括跳过和失败的项目。 [逐键对照](CHANGELOG.md#k562) · [ImportModal](https://github.com/ramensoftware/windhawk/blob/929b711c063b7b976b3e1727bde30dd34823e68c/src/windhawk-frontend/apps/windhawk-frontend/src/app/panel/settings/userData/ImportModal.tsx#L872-L895)
+
+“Already installed content was kept” could suggest existing settings were untouched. Importing can overwrite a mod’s settings, so the translation spells out that cancellation does not undo completed operations. “Processed” includes skipped and failed items. [Change entry](CHANGELOG.md#k562) · [ImportModal](https://github.com/ramensoftware/windhawk/blob/929b711c063b7b976b3e1727bde30dd34823e68c/src/windhawk-frontend/apps/windhawk-frontend/src/app/panel/settings/userData/ImportModal.tsx#L872-L895)
 
 [回目录](#index) · [Index](#index)
 
