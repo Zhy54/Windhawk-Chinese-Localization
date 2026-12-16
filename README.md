@@ -1,43 +1,27 @@
-# Windhawk translation
+# Windhawk Chinese Localization / Windhawk 中文本地化
 
-To translate Windhawk, pick one of the
-[YAML](https://en.wikipedia.org/wiki/YAML) files (for example, [en.yml](en.yml)
-for English), and translate the text on the right side of the colon.
+This fork documents my Chinese localization work for [Windhawk](https://github.com/ramensoftware/windhawk). The current review covers Simplified Chinese for Windhawk 2.0 Beta 1.
 
-For example, here's an excerpt from the English translation file:
+本仓库记录我参与的 [Windhawk](https://github.com/ramensoftware/windhawk) 中文本地化工作。本次审校范围为 Windhawk 2.0 Beta 1 的简体中文。
 
-```yml
-app:
-  appHeader:
-    home: "Home"
-    explore: "Explore"
-    settings: "Settings"
-    about: "About"
-```
+## Simplified Chinese / 简体中文
 
-In this excerpt, the "Home", "Explore", "Settings", and "About" are the strings
-that need to be translated.
+[Upstream PR](https://github.com/ramensoftware/windhawk-translate/pulls?q=is%3Apr+author%3AZhy54+head%3Azh-cn-overhaul) · [Revised zh-CN.yml](https://github.com/Zhy54/Windhawk-Chinese-Localization/blob/5775c0504836741dfe7199409a54d3619e91552b/zh-CN.yml) · [Translation baseline](https://github.com/ramensoftware/windhawk-translate/tree/7fd5e1b9e5a491aa1de847cd217e4ae1106e30b9)
 
-## Contributing via GitHub
+[上游 PR](https://github.com/ramensoftware/windhawk-translate/pulls?q=is%3Apr+author%3AZhy54+head%3Azh-cn-overhaul) · [修订后的 zh-CN.yml](https://github.com/Zhy54/Windhawk-Chinese-Localization/blob/5775c0504836741dfe7199409a54d3619e91552b/zh-CN.yml) · [翻译基线](https://github.com/ramensoftware/windhawk-translate/tree/7fd5e1b9e5a491aa1de847cd217e4ae1106e30b9)
 
-If you're familiar with GitHub, you can contribute a translation by submitting a
-pull request.
+Of 665 entries, 321 are unchanged, 291 revised and 53 newly translated. The revised file is on `zh-cn-overhaul`. The language files on `main` retain their upstream values.
 
-## Contributing via email
+共 665 条，保留 321 条，修订 291 条，补译 53 条。修订稿位于 `zh-cn-overhaul` 分支。`main` 分支的语言文件保留上游原文。
 
-If you're not familiar with GitHub, you can [download the translation
-files](https://github.com/ramensoftware/windhawk-translate/archive/refs/heads/main.zip),
-translate one of the files, and [send it via
-email](https://ramensoftware.com/contact).
+| English | 中文 |
+|---|---|
+| [Glossary](docs/GLOSSARY.md) · Terms, examples and reasons for each choice | [术语表](docs/GLOSSARY.md) · 译名、例句及选词理由 |
+| [Style guide](docs/STYLE-GUIDE.md) · UI wording, punctuation and formatting | [翻译规范](docs/STYLE-GUIDE.md) · 界面措辞、标点与格式 |
+| [Reasons for revision](docs/REVISION-REPORT.md) · 20 examples with English glosses of both translations | [修订理由](docs/REVISION-REPORT.md) · 20 个实例，附新旧译文的英文释义 |
+| [Change log](docs/CHANGELOG.md) · All 344 changes by key | [变更明细](docs/CHANGELOG.md) · 按键列出全部 344 条变更 |
+| [Verification](docs/QA.md) · Static checks, planned in-app tests and open questions | [核验记录](docs/QA.md) · 静态检查、实机测试计划及待核事项 |
 
-## Ampersand (`&`) prefixes in program translation
+For instructions on contributing translations, see the [upstream README](https://github.com/ramensoftware/windhawk-translate#readme).
 
-Some of the strings in the program language files contain the ampersand symbol
-([example](https://github.com/ramensoftware/windhawk-translate/blob/05348552fd2e48b3fdc344a6a45b7c872a55af67/en.yml#L16)).
-
-The ampersand symbol is used to designate an access key shortcut. You can read
-more about it
-[here](https://learn.microsoft.com/en-us/dotnet/desktop/winforms/controls/how-to-create-access-keys?view=netdesktop-8.0).
-
-While translating, you can omit the ampersand symbols, but keeping them in your
-translation will ease the usage of the program in your language.
+参与翻译的方式见[上游说明](https://github.com/ramensoftware/windhawk-translate#readme)。

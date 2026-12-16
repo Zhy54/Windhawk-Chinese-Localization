@@ -1,0 +1,84 @@
+# Windhawk 简中翻译规范 / Simplified Chinese style guide
+
+[返回 PR 正文](https://github.com/ramensoftware/windhawk-translate/pulls?q=is%3Apr+author%3AZhy54+head%3Azh-cn-overhaul) · [术语](GLOSSARY.md) · [规范](STYLE-GUIDE.md) · [理由](REVISION-REPORT.md) · [明细](CHANGELOG.md) · [核验](QA.md)
+
+[Back to PR](https://github.com/ramensoftware/windhawk-translate/pulls?q=is%3Apr+author%3AZhy54+head%3Azh-cn-overhaul) · [Glossary](GLOSSARY.md) · [Style](STYLE-GUIDE.md) · [Rationale](REVISION-REPORT.md) · [Changes](CHANGELOG.md) · [QA](QA.md)
+
+以下为 2.0 Beta 1 简中修订采用的做法。上游要求见[贡献说明](https://github.com/ramensoftware/windhawk-translate/blob/7fd5e1b9e5a491aa1de847cd217e4ae1106e30b9/README.md)。用词见[术语表](GLOSSARY.md)。
+
+These conventions apply to the 2.0 Beta 1 Simplified Chinese revision. See the [contribution guide](https://github.com/ramensoftware/windhawk-translate/blob/7fd5e1b9e5a491aa1de847cd217e4ae1106e30b9/README.md) for upstream requirements and the [glossary](GLOSSARY.md) for terminology.
+
+- [1　判断文本出现的位置](#s1) / [Identifying the UI context](#s1)
+- [2　条件、范围与语气](#s2) / [Conditions, scope and tone](#s2)
+- [3　称呼、句式与标点](#s3) / [Address, sentences and punctuation](#s3)
+- [4　间距与专名](#s4) / [Spacing and names](#s4)
+- [5　访问键和文件格式](#s5) / [Access keys and file format](#s5)
+
+<a id="s1"></a>
+
+## 1　判断文本出现的位置 / Identifying the UI context
+
+| 中文 | English |
+|---|---|
+| 按钮写操作，状态写结果，确认框写决定及后果。例如“移除模组”“已卸载”“确定要移除此模组吗？” | Use actions on buttons, results in status text and decisions with consequences in confirmations. Examples include “Remove mod”, “Unloaded” and “Are you sure you want to remove this mod?” |
+| 标题和说明连读。“始终在本地编译模组”概括开关作用，服务器上有预编译文件时的默认行为放在说明中。若标题单独出现，先核对界面。 | Read the label and description together. “Always compile mods locally” names the action. The description explains the default when precompiled files are available. Verify the layout if the label appears alone. |
+| 并排检查相邻的否定选项。“不自动显示工具箱”控制窗口何时出现，“禁用工具箱快捷键”控制按键注册。分别核对开启后的效果。 | Check neighboring negative switches together. “Don’t automatically show the toolkit” controls when the window appears. “Disable the toolkit shortcut” controls registration. Verify what enabling each switch does. |
+
+<a id="s2"></a>
+
+## 2　条件、范围与语气 / Conditions, scope and tone
+
+| 英文线索 / Cue | 中文 | English |
+|---|---|---|
+| recommended | 用“推荐”，保留建议强度。 | Use 推荐 (“recommended”) at the original strength. |
+| at least / at most | “不小于 / 不大于”包含边界值。 | Use 不小于 / 不大于 to include the endpoints. |
+| available | 交代可用的对象，如“如果 Windhawk 服务器上有模组的预编译二进制文件”。 | Identify what is available, e.g. “if the Windhawk server has precompiled binaries for the mod”. |
+| this mod / current user | “此模组”“当前用户”保留设置生效的范围。 | Retain 此模组 and 当前用户 to identify the affected mod or user. |
+| canceled after | “已处理”计进度，成功数另看结果。 | 已处理 counts processed items. Successes are reported separately. |
+| Install only… | “除非……否则请勿安装”把选择交给安装者。 | “Unless… do not install” directs the person making the choice. |
+
+用上下文确认对象和词义。若需要额外说明前提、保证或例外，在[源文疑问](QA.md#source)中记录，供各语言共同处理。
+
+Use context to resolve references and word senses. Record any extra prerequisite, guarantee or exception in [source questions](QA.md#source) for consideration across languages.
+
+<a id="s3"></a>
+
+## 3　称呼、句式与标点 / Address, sentences and punctuation
+
+| 中文 | English |
+|---|---|
+| 直接称呼用“您”。短操作可省主语，如“继续编辑”。报错先说发生了什么，再说下一步。 | Use polite 您 for direct address. Omit the subject in short controls such as “Keep editing”. Give the error first and the next step second. |
+| 标题、选项和按钮通常省略句号。完整说明按意思分句，同组输入提示采用一致句式。 | Usually omit final periods on headings, options and buttons. Split descriptions by meaning and use parallel phrasing for adjacent input prompts. |
+| 中文正文用全角标点，界面名称用“高级”这样的引号。单个符号键用 `「/」` 突出。组合键 `Ctrl+Win+W` 保留顺序和半角加号。 | Use full-width Chinese punctuation and quote UI names as in “高级” (Advanced). Set off a punctuation key as `「/」`. Keep the order and ASCII plus signs in `Ctrl+Win+W`. |
+| 拆句时保持条件与结果相连。设置位置可以后置，如“（在‘高级’选项卡中设置）”。 | Keep conditions with their consequences when splitting sentences. The location can follow in parentheses, e.g. “(configured in the Advanced tab)”. |
+
+### 紧凑界面的省略号 / Ellipses in compact controls
+
+英文 27 处用 `...`。原简中有 18 处 `...`、9 处 `…`。本稿在相同的 27 处统一使用单个 U+2026 `…`，例如“正在加载…”和“导出…”。这是软件界面常见的紧凑写法，比中文正文的六点 `……` 节省空间，同时保留可辨识的提示。
+
+English uses `...` in 27 strings. The previous Chinese used `...` in 18 and `…` in 9. All 27 now use one U+2026 `…`, as in “正在加载…” (Loading…) and “导出…” (Export…). This compact UI convention uses less space than the six dots `……` typical of Chinese prose while keeping the cue recognizable.
+
+<a id="s4"></a>
+
+## 4　间距与专名 / Spacing and names
+
+| 中文 | English |
+|---|---|
+| 中文与独立英文名、数字、变量之间通常留一个半角空格。如 `退出 Windhawk`、`32 位整数`、`安装 {{mod}}`。中文标点旁不额外加空格。 | Normally separate Chinese from standalone names, numbers and variables with one ASCII space, as in `退出 Windhawk`, `32 位整数` and `安装 {{mod}}`. Avoid extra spaces around Chinese punctuation. |
+| 保留 `v{{version}}`、`%d.%01d`、`*.exe` 的内部格式和产品名大小写。界面已插入的分隔符不用重复。 | Preserve the internal formatting of `v{{version}}`, `%d.%01d` and `*.exe` and the capitalization of product names. Omit separators supplied by the control. |
+| 同一功能连查菜单、窗口标题、说明和网站。不同语境可用不同译名，如 review 分为评价与审核。 | Check the same action across menus, titles, descriptions and the website. Distinguish senses such as user feedback and moderation for “review”. |
+
+<a id="s5"></a>
+
+## 5　访问键和文件格式 / Access keys and file format
+
+| 中文 | English |
+|---|---|
+| 上游允许省略访问键。本稿保留 `&` 后的字母，转为大写后置。`&Open Windhawk` → `打开 Windhawk(&O)`。同菜单查重。`Backup & restore` 的 `&` 是连词，译为“备份与还原”。 | Upstream allows omission. Keep the letter after `&` in uppercase at the end, as in `&Open Windhawk` → `打开 Windhawk(&O)`. Check for collisions within a menu. The ampersand in `Backup & restore` means “and”, translated as 与. |
+| 保持键名、层级和顺序。分别核对 `$(^NameDA)`、`${VERSION_DISPLAY}`、`%d%%`、`{{count}}`、`<0>…</0>` 与转义。 | Preserve keys, hierarchy and order. Check `$(^NameDA)`, `${VERSION_DISPLAY}`, `%d%%`, `{{count}}`, `<0>…</0>` and escapes separately. |
+| 位置参数顺序不变。具名参数可按句法移动，如“正在为 `{{target}}` 编译 `{{mod}}`…”。核实参数指代，标签只包住可点击部分。 | Keep positional arguments in order. Named arguments may move with syntax, as in “正在为 `{{target}}` 编译 `{{mod}}`…” (compiling the mod for the target). Check their roles and wrap only clickable text in link tags. |
+| 英文独有的 16 个 `_one` 均有简中 `_other` 对应项，沿用简中结构。保留拼接空格，以 UTF-8、LF 复查解析和差异。 | All 16 English-only `_one` keys have Chinese `_other` counterparts. Keep the Chinese structure and joining spaces. Recheck parsing and the diff using UTF-8 and LF. |
+
+[返回 PR 正文](https://github.com/ramensoftware/windhawk-translate/pulls?q=is%3Apr+author%3AZhy54+head%3Azh-cn-overhaul) · [术语](GLOSSARY.md) · [规范](STYLE-GUIDE.md) · [理由](REVISION-REPORT.md) · [明细](CHANGELOG.md) · [核验](QA.md)
+
+[Back to PR](https://github.com/ramensoftware/windhawk-translate/pulls?q=is%3Apr+author%3AZhy54+head%3Azh-cn-overhaul) · [Glossary](GLOSSARY.md) · [Style](STYLE-GUIDE.md) · [Rationale](REVISION-REPORT.md) · [Changes](CHANGELOG.md) · [QA](QA.md)
