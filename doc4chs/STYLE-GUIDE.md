@@ -1,8 +1,8 @@
 # Windhawk 简中翻译规范 / Simplified Chinese style guide
 
-[返回 PR 正文](https://github.com/ramensoftware/windhawk-translate/pull/129) · [术语](GLOSSARY.md) · [规范](STYLE-GUIDE.md) · [理由](REVISION-REPORT.md) · [明细](CHANGELOG.md) · [核验](QA.md)
+[返回 PR 正文](https://github.com/ramensoftware/windhawk-translate/pull/129) · [术语](GLOSSARY.md) · [规范](STYLE-GUIDE.md) · [理由](PR_129/REVISION-REPORT.md) · [明细](PR_129/CHANGELOG.md) · [核验](PR_129/QA.md)
 
-[Back to PR](https://github.com/ramensoftware/windhawk-translate/pull/129) · [Glossary](GLOSSARY.md) · [Style](STYLE-GUIDE.md) · [Rationale](REVISION-REPORT.md) · [Changes](CHANGELOG.md) · [QA](QA.md)
+[Back to PR](https://github.com/ramensoftware/windhawk-translate/pull/129) · [Glossary](GLOSSARY.md) · [Style](STYLE-GUIDE.md) · [Rationale](PR_129/REVISION-REPORT.md) · [Changes](PR_129/CHANGELOG.md) · [QA](PR_129/QA.md)
 
 以下为 2.0 Beta 1 简中修订采用的做法。上游要求见[贡献说明](https://github.com/ramensoftware/windhawk-translate/blob/7fd5e1b9e5a491aa1de847cd217e4ae1106e30b9/README.md)。用词见[术语表](GLOSSARY.md)。
 
@@ -39,9 +39,9 @@ These conventions apply to the 2.0 Beta 1 Simplified Chinese revision. See the [
 | might help | 用“可能有助于”，保留处理效果的不确定性。 | Use 可能有助于 to preserve uncertainty about whether a suggested action will help. |
 | Install only… | “除非……否则请勿安装”把选择交给安装者。 | “Unless… do not install” directs the person making the choice. |
 
-用上下文确认对象和词义。若需要额外说明前提、保证或例外，在[源文疑问](QA.md#source)中记录，供各语言共同处理。
+用上下文确认对象和词义。若需要额外说明前提、保证或例外，在[源文疑问](PR_129/QA.md#source)中记录，供各语言共同处理。
 
-Use context to resolve references and word senses. Record any extra prerequisite, guarantee or exception in [source questions](QA.md#source) for consideration across languages.
+Use context to resolve references and word senses. Record any extra prerequisite, guarantee or exception in [source questions](PR_129/QA.md#source) for consideration across languages.
 
 <a id="s3"></a>
 
@@ -81,6 +81,6 @@ English uses `...` in 27 strings. The previous Chinese used `...` in 18 and `…
 | 位置参数顺序不变。具名参数可按句法移动，如“正在为 `{{target}}` 编译 `{{mod}}`…”。核实参数指代，标签只包住可点击部分。 | Keep positional arguments in order. Named arguments may move with syntax, as in “正在为 `{{target}}` 编译 `{{mod}}`…” (compiling the mod for the target). Check their roles and wrap only clickable text in link tags. |
 | 英文独有的 16 个 `_one` 均有简中 `_other` 对应项，沿用简中结构。保留拼接空格，以 UTF-8、LF 复查解析和差异。 | All 16 English-only `_one` keys have Chinese `_other` counterparts. Keep the Chinese structure and joining spaces. Recheck parsing and the diff using UTF-8 and LF. |
 
-[返回 PR 正文](https://github.com/ramensoftware/windhawk-translate/pull/129) · [术语](GLOSSARY.md) · [规范](STYLE-GUIDE.md) · [理由](REVISION-REPORT.md) · [明细](CHANGELOG.md) · [核验](QA.md)
+[返回 PR 正文](https://github.com/ramensoftware/windhawk-translate/pull/129) · [术语](GLOSSARY.md) · [规范](STYLE-GUIDE.md) · [理由](PR_129/REVISION-REPORT.md) · [明细](PR_129/CHANGELOG.md) · [核验](PR_129/QA.md)
 
-[Back to PR](https://github.com/ramensoftware/windhawk-translate/pull/129) · [Glossary](GLOSSARY.md) · [Style](STYLE-GUIDE.md) · [Rationale](REVISION-REPORT.md) · [Changes](CHANGELOG.md) · [QA](QA.md)
+[Back to PR](https://github.com/ramensoftware/windhawk-translate/pull/129) · [Glossary](GLOSSARY.md) · [Style](STYLE-GUIDE.md) · [Rationale](PR_129/REVISION-REPORT.md) · [Changes](PR_129/CHANGELOG.md) · [QA](PR_129/QA.md)

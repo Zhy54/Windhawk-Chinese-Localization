@@ -1,12 +1,12 @@
 # Windhawk 简中术语表 / Simplified Chinese glossary
 
-[返回 PR 正文](https://github.com/ramensoftware/windhawk-translate/pull/129) · [术语](GLOSSARY.md) · [规范](STYLE-GUIDE.md) · [理由](REVISION-REPORT.md) · [明细](CHANGELOG.md) · [核验](QA.md)
+[返回 PR 正文](https://github.com/ramensoftware/windhawk-translate/pull/129) · [术语](GLOSSARY.md) · [规范](STYLE-GUIDE.md) · [理由](PR_129/REVISION-REPORT.md) · [明细](PR_129/CHANGELOG.md) · [核验](PR_129/QA.md)
 
-[Back to PR](https://github.com/ramensoftware/windhawk-translate/pull/129) · [Glossary](GLOSSARY.md) · [Style](STYLE-GUIDE.md) · [Rationale](REVISION-REPORT.md) · [Changes](CHANGELOG.md) · [QA](QA.md)
+[Back to PR](https://github.com/ramensoftware/windhawk-translate/pull/129) · [Glossary](GLOSSARY.md) · [Style](STYLE-GUIDE.md) · [Rationale](PR_129/REVISION-REPORT.md) · [Changes](PR_129/CHANGELOG.md) · [QA](PR_129/QA.md)
 
-适用于 2.0 Beta 1。实例列出英文基线和当前简中译文。参看[创建副本](REVISION-REPORT.md#r120)和[账号验证](REVISION-REPORT.md#r594)的选词依据。
+适用于 2.0 Beta 1。实例列出英文基线和当前简中译文。参看[创建副本](PR_129/REVISION-REPORT.md#r120)和[账号验证](PR_129/REVISION-REPORT.md#r594)的选词依据。
 
-For 2.0 Beta 1. Examples show the English baseline and the current Chinese wording. See the reasoning for [creating a copy](REVISION-REPORT.md#r120) and [account verification](REVISION-REPORT.md#r594).
+For 2.0 Beta 1. Examples show the English baseline and the current Chinese wording. See the reasoning for [creating a copy](PR_129/REVISION-REPORT.md#r120) and [account verification](PR_129/REVISION-REPORT.md#r594).
 
 - [模组、来源与版本](#s1) / [Mods, origin and versions](#s1)
 - [配置、备份与进程](#s2) / [Configuration, backups and processes](#s2)
@@ -110,6 +110,6 @@ For 2.0 Beta 1. Examples show the English baseline and the current Chinese wordi
 | Issue · GitHub | Issue | `Share your experience with the mod to help others decide whether to install it. Found a bug or have an idea for a feature? Please <0>open an issue on GitHub</0> instead.`<br>`分享您使用此模组的体验，帮助他人决定是否安装。发现问题或有功能建议？请改为<0>在 GitHub 上提交 Issue</0>。` | 保留平台用语，方便找到 Issues 入口。<br>Retain the platform term to help users find the Issues tab. |
 | Issue · troubleshooting | 问题 | `Can be useful for troubleshooting issues with the mod.`<br>`可用于排查模组问题。` | 指模组运行中遇到的问题。<br>A problem encountered while running a mod. |
 
-[返回 PR 正文](https://github.com/ramensoftware/windhawk-translate/pull/129) · [术语](GLOSSARY.md) · [规范](STYLE-GUIDE.md) · [理由](REVISION-REPORT.md) · [明细](CHANGELOG.md) · [核验](QA.md)
+[返回 PR 正文](https://github.com/ramensoftware/windhawk-translate/pull/129) · [术语](GLOSSARY.md) · [规范](STYLE-GUIDE.md) · [理由](PR_129/REVISION-REPORT.md) · [明细](PR_129/CHANGELOG.md) · [核验](PR_129/QA.md)
 
-[Back to PR](https://github.com/ramensoftware/windhawk-translate/pull/129) · [Glossary](GLOSSARY.md) · [Style](STYLE-GUIDE.md) · [Rationale](REVISION-REPORT.md) · [Changes](CHANGELOG.md) · [QA](QA.md)
+[Back to PR](https://github.com/ramensoftware/windhawk-translate/pull/129) · [Glossary](GLOSSARY.md) · [Style](STYLE-GUIDE.md) · [Rationale](PR_129/REVISION-REPORT.md) · [Changes](PR_129/CHANGELOG.md) · [QA](PR_129/QA.md)
