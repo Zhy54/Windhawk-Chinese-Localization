@@ -11,6 +11,7 @@
 Examples are grouped by reason. Each example includes the full English source and both Chinese translations, with English glosses explaining each translation. ∅ marks missing text.
 
 - [PR #129 审阅后续](#pr129-follow-up) / [PR #129 review follow-up](#pr129-follow-up)
+- [PR #129 收尾](#pr129-final-follow-up) / [PR #129 final follow-up](#pr129-final-follow-up)
 - [纠正页面用途](#r11) / [Correcting the screen’s purpose](#r11)
 - [纠正建议的对象与强度](#r15) / [Restoring the intended advice](#r15)
 - [纠正否定范围](#r422) / [Correcting the scope of negation](#r422)
@@ -38,9 +39,9 @@ Examples are grouped by reason. Each example includes the full English source an
 
 ## PR #129 审阅后续 / PR #129 review follow-up
 
-相对已提交稿 `c86da49`，这次在本仓库的 `main` 分支更新 11 条。以下是维护者 m417z 明确的程序行为，以及根据 Claude 审阅所做的调整。 [维护者答复与 Claude 审阅](https://github.com/ramensoftware/windhawk-translate/pull/129#issuecomment-7839296127)
+首轮审阅后，从已提交稿 `c86da49` 到 `4eac7e2` 共更新 11 条。以下是维护者 m417z 明确的程序行为，以及根据 Claude 审阅所做的调整。 [维护者答复与 Claude 审阅](https://github.com/ramensoftware/windhawk-translate/pull/129#issuecomment-7839296127)
 
-This follow-up updates 11 strings on my `main` branch relative to the submitted revision `c86da49`. It records the behavior clarified by maintainer m417z and the changes made following the Claude review. [Maintainer reply and Claude review](https://github.com/ramensoftware/windhawk-translate/pull/129#issuecomment-7839296127)
+The first follow-up, from `c86da49` to `4eac7e2`, revised 11 strings. It records the behavior clarified by maintainer m417z and the changes made following the Claude review. [Maintainer reply and Claude review](https://github.com/ramensoftware/windhawk-translate/pull/129#issuecomment-7839296127)
 
 | 条目 / Strings | 中文 | English |
 |---|---|---|
@@ -54,6 +55,23 @@ This follow-up updates 11 strings on my `main` branch relative to the submitted 
 同时沿用此前的[未加载](https://github.com/ramensoftware/windhawk-translate/pull/129#discussion_r4954042640)和[随回复提交版本号](#r166)两处处理。维护者认可回复版本的简中写法，并保留英文。 [维护者答复](https://github.com/ramensoftware/windhawk-translate/pull/129#issuecomment-7839296127)
 
 The earlier [mod status](https://github.com/ramensoftware/windhawk-translate/pull/129#discussion_r4954042640) and [reply version](#r166) revisions still apply. The maintainer accepted the explicit Chinese reply wording and kept the English. [Maintainer reply](https://github.com/ramensoftware/windhawk-translate/pull/129#issuecomment-7839296127)
+
+[回目录](#index) · [Index](#index)
+
+<a id="pr129-final-follow-up"></a>
+
+## PR #129 收尾 / PR #129 final follow-up
+
+按维护者回复，收尾提交修订四条已有译文，并新增两条译者署名链接。核验记录保留了最初提出的两处英文范围问题及结论。 [维护者回复](https://github.com/ramensoftware/windhawk-translate/pull/129#issuecomment-7845877300) · [收尾提交](https://github.com/Zhy54/Windhawk-Chinese-Localization/commit/003950911ca35fbeddbf620fb0736daadd607a88) · [英文范围核验](QA.md#source)
+
+In response to the maintainer, the final commit revises four existing strings and adds two translator credit links. The QA record retains both original questions about the English wording and their resolutions. [Maintainer reply](https://github.com/ramensoftware/windhawk-translate/pull/129#issuecomment-7845877300) · [Final commit](https://github.com/Zhy54/Windhawk-Chinese-Localization/commit/003950911ca35fbeddbf620fb0736daadd607a88) · [Source scope](QA.md#source)
+
+| 条目 / Item | 中文 | English |
+|---|---|---|
+| [导入警告](CHANGELOG.md#k538) / [Import warning](CHANGELOG.md#k538) | 把“文件中的所有模组”收窄为“所选模组”，与实际导入和新版英文的范围一致。 | Specify “the selected mods” to match what the import does and what the updated English says. |
+| [隐藏托盘图标](CHANGELOG.md#k471) / [Hidden tray icon](CHANGELOG.md#k471) | 补上“从托盘”，明确关闭此选项是从托盘退出的前提。 | Add “from the tray” to identify the exit path that requires disabling this setting first. |
+| [关于页署名](CHANGELOG.md#k568) / [About page credit](CHANGELOG.md#k568) | 改为“由……开发”，链接只覆盖开发者名称。 | Use a neutral developer credit and link only the developer name. |
+| [译者署名](CHANGELOG.md#k445) / [Translator credits](CHANGELOG.md#k445) | 原译者居首并保留原联系方式，新增本次译者署名及联系方式，并以 GitHub 用户名和主页致谢 keflag 在 #116 中的贡献。 | Keep the original translators first with their contact link, add the current translator and contact link, and acknowledge keflag’s work on #116 using the GitHub handle and profile. |
 
 [回目录](#index) · [Index](#index)
 

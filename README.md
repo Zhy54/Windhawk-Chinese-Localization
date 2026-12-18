@@ -10,16 +10,16 @@ This fork documents my Chinese localization work for [Windhawk](https://github.c
 
 [上游 PR](https://github.com/ramensoftware/windhawk-translate/pull/129) · [修订后的 zh-CN.yml](zh-CN.yml) · [翻译基线](https://github.com/ramensoftware/windhawk-translate/tree/7fd5e1b9e5a491aa1de847cd217e4ae1106e30b9)
 
-Of 665 entries, 322 are unchanged, 290 revised and 53 newly translated compared with the baseline. The `main` branch contains the latest file and supporting notes, including 11 wording updates after the PR review. [Review follow-up](doc4chs/PR_129/REVISION-REPORT.md#pr129-follow-up) · [PR #129 snapshot before this follow-up](https://github.com/Zhy54/Windhawk-Chinese-Localization/blob/c86da49858d7ef28ee0836e4bb41a7d6a96d9bc1/zh-CN.yml)
+Of 665 baseline entries, 320 are unchanged, 292 revised and 53 newly translated. The updated file contains 667 keys, including two new translator credit links. The latest file and the review notes are on `main`. [Review follow-up](doc4chs/PR_129/REVISION-REPORT.md#pr129-follow-up) · [PR #129 snapshot before this follow-up](https://github.com/Zhy54/Windhawk-Chinese-Localization/blob/c86da49858d7ef28ee0836e4bb41a7d6a96d9bc1/zh-CN.yml)
 
-相对基线，共 665 条，保留 322 条，修订 290 条，补译 53 条。`main` 上的最新版及配套说明包含 PR 审阅后的 11 条措辞更新。 [审阅后续](doc4chs/PR_129/REVISION-REPORT.md#pr129-follow-up) · [PR #129 本轮更新前的提交稿](https://github.com/Zhy54/Windhawk-Chinese-Localization/blob/c86da49858d7ef28ee0836e4bb41a7d6a96d9bc1/zh-CN.yml)
+原有 665 个键中，保留 320 条，修订 292 条，补译 53 条。新增两条译者署名链接，更新后共 667 个键。最新版和审阅记录位于 `main`。 [审阅后续](doc4chs/PR_129/REVISION-REPORT.md#pr129-follow-up) · [PR #129 本轮更新前的提交稿](https://github.com/Zhy54/Windhawk-Chinese-Localization/blob/c86da49858d7ef28ee0836e4bb41a7d6a96d9bc1/zh-CN.yml)
 
 | English | 中文 |
 |---|---|
 | [Glossary](doc4chs/GLOSSARY.md) · Terms, examples and reasons for each choice | [术语表](doc4chs/GLOSSARY.md) · 译名、例句及选词理由 |
 | [Style guide](doc4chs/STYLE-GUIDE.md) · UI wording, punctuation and formatting | [翻译规范](doc4chs/STYLE-GUIDE.md) · 界面措辞、标点与格式 |
 | [Reasons for revision](doc4chs/PR_129/REVISION-REPORT.md) · 22 examples with English glosses of both translations | [修订理由](doc4chs/PR_129/REVISION-REPORT.md) · 22 个实例，附新旧译文的英文释义 |
-| [Change log](doc4chs/PR_129/CHANGELOG.md) · All 343 changes by key | [变更明细](doc4chs/PR_129/CHANGELOG.md) · 按键列出全部 343 条变更 |
+| [Change log](doc4chs/PR_129/CHANGELOG.md) · All 347 changes by key | [变更明细](doc4chs/PR_129/CHANGELOG.md) · 按键列出全部 347 条变更 |
 | [Verification](doc4chs/PR_129/QA.md) · Static checks, planned in-app tests and open questions | [核验记录](doc4chs/PR_129/QA.md) · 静态检查、实机测试计划及待核事项 |
 
 For instructions on contributing translations, see the [upstream README](https://github.com/ramensoftware/windhawk-translate#readme).

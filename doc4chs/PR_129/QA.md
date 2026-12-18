@@ -17,16 +17,16 @@ I reviewed all 665 Chinese strings individually and checked selected controls ag
 | 项目 / Check | 中文 | English |
 |---|---|---|
 | YAML | UTF-8，无 BOM，LF，末尾一个换行。逐层查重并重新解析，未发现重复键。 | UTF-8 without BOM, LF, one final newline. Reparsed and checked every mapping level. No duplicate keys. |
-| 键 / Keys | 全部 665 个键的名称和顺序不变，空值由 53 个减至 0 个。 | All 665 keys retain their names and order. Empty translations went from 53 to 0. |
+| 键 / Keys | 原有 665 个键的名称及相对顺序保持不变，空值由 53 个减至 0 个。新增两个署名链接键，共 667 个键。 | All 665 baseline keys retain their names and relative order. Empty translations went from 53 to 0. Two new credit link keys bring the total to 667. |
 | 复数 / Plurals | 英文 681 键，多出的 16 个 `_one` 均有简中 `_other` 对应项。 | English has 681 keys. Each of the 16 extra `_one` keys has a Chinese `_other` counterpart. |
-| 标记 / Tokens | 核对 97 条带标记的文本，保留变量、格式说明符、标签和转义。编译提示沿用先 `{{target}}` 后 `{{mod}}` 的中文语序。 | Checked 97 strings with tokens. Variables, format specifiers, tags and escapes are preserved. The compilation message keeps `{{target}}` before `{{mod}}` in Chinese. |
-| 字面值 / Literals | 核对剩余时间前导空格、`%s%s`、`critical.exe`、`*`、`*.exe`。署名和邮箱链接未改。 | Checked the leading space before remaining time, `%s%s`, `critical.exe`, `*` and `*.exe`. Credits and the email link are unchanged. |
+| 标记 / Tokens | 核对 97 条带标记的文本，保留变量、格式说明符、标签和转义。编译提示沿用先 `{{target}}` 后 `{{mod}}` 的中文语序。另核对两处署名的链接范围和译者署名中新增的标签。 | Checked 97 baseline strings with tokens. Variables, format specifiers, tags and escapes are preserved. The compilation message keeps `{{target}}` before `{{mod}}` in Chinese. Also checked the two credit labels’ link boundaries and the new translator credit tags. |
+| 字面值 / Literals | 核对剩余时间前导空格、`%s%s`、`critical.exe`、`*`、`*.exe`。原译者邮箱链接原样保留，并按维护者方案新增两条链接。 | Checked the leading space before remaining time, `%s%s`, `critical.exe`, `*` and `*.exe`. The original translator email link is preserved, with two additional links requested by the maintainer. |
 | 访问键 / Access keys | 20 个字母均与英文一致。9 个预设控件分组内未发现冲突，实际同屏情况仍待测。 | All 20 letters match English. No conflicts within 9 predefined groups. Actual screen grouping still needs testing. |
 | 一致性 / Consistency | 比较 17 组文案，允许链接标签、访问键等外层格式有别，包括设置与网站的翻译入口。 | Compared 17 groups including the translation links in settings and on the website, allowing for wrappers such as tags and access keys. |
 
-与 PR #129 已提交稿相比，复核了 11 条措辞更新。键名、排序、占位符、标签和访问键均核对通过。下表按上游基线统计。 [审阅后续](REVISION-REPORT.md#pr129-follow-up)
+首轮审阅后更新了 11 条措辞。收尾提交更新四条已有文本，并新增两条署名链接。已核对键名与顺序、占位符、标签及链接对应关系。下表按原有 665 个键统计。 [收尾记录](REVISION-REPORT.md#pr129-final-follow-up)
 
-The follow-up changes wording in 11 strings compared with the submitted PR. Keys, order, placeholders, tags and access keys passed static checks. The table below uses the upstream baseline. [Review follow-up](REVISION-REPORT.md#pr129-follow-up)
+The first follow-up revised 11 strings. The final commit revises four existing strings and adds two credit links. Keys, order, placeholders, tags and link targets were checked. The table below covers the 665 baseline keys. [Final follow-up](REVISION-REPORT.md#pr129-final-follow-up)
 
 ### 变更分布 / Distribution
 
@@ -34,9 +34,9 @@ The follow-up changes wording in 11 strings compared with the submitted PR. Keys
 |---|---:|---:|---:|---:|
 | 安装程序 / Installer | 4 | 31 | 0 | 35 |
 | 托盘和原生窗口 / Tray and native windows | 8 | 33 | 0 | 41 |
-| 应用界面，不含网站 / App UI excluding website | 287 | 211 | 53 | 551 |
+| 应用界面，不含网站 / App UI excluding website | 285 | 213 | 53 | 551 |
 | 网站 / Website | 23 | 15 | 0 | 38 |
-| **总计 / Total** | **322** | **290** | **53** | **665** |
+| **基线合计 / Baseline total** | **320** | **292** | **53** | **665** |
 
 ## 实机验证计划 / In-app test plan
 
@@ -58,14 +58,16 @@ The follow-up changes wording in 11 strings compared with the submitted PR. Keys
 
 ## 英文范围待核 / Source scope to confirm
 
-| 键 / Key | 中文 | English |
-|---|---|---|
-| `app.settings.hideTrayIcon.description` | 说明要求退出前关闭此选项，工具箱也有退出入口。请确认该要求是否特指从托盘退出。 | The description requires turning this option off before exiting. The toolkit also offers an exit action. Please confirm whether the requirement applies specifically to exiting from the tray. |
-| `app.settings.userData.import.trustDescription` | 警告说文件中所有模组，覆盖提示说所选模组。请确认部分导入时警告应涵盖的范围。 | The warning refers to every mod in the file while the overwrite notice refers to selected mods. Please confirm the intended scope for partial imports. |
+**已完结 / Resolved** · [维护者回复 / Maintainer reply](https://github.com/ramensoftware/windhawk-translate/pull/129#issuecomment-7845877300) · [收尾提交 / Final commit](https://github.com/Zhy54/Windhawk-Chinese-Localization/commit/003950911ca35fbeddbf620fb0736daadd607a88)
 
-两处译文暂时保留英文所述范围。欢迎其他译者和维护者结合实机结果复核。
+| 键 / Key | 原问题 | Original question | 确认结果 / Resolution |
+|---|---|---|---|
+| `app.settings.hideTrayIcon.description` | 说明要求退出前关闭此选项，工具箱也有退出入口。请确认该要求是否特指从托盘退出。 | The description requires turning this option off before exiting. The toolkit also offers an exit action. Please confirm whether the requirement applies specifically to exiting from the tray. | 仅指从托盘退出。简中已补上“从托盘”。 / Applies to exiting from the tray. The Chinese now says so. |
+| `app.settings.userData.import.trustDescription` | 警告说文件中所有模组，覆盖提示说所选模组。请确认部分导入时警告应涵盖的范围。 | The warning refers to every mod in the file while the overwrite notice refers to selected mods. Please confirm the intended scope for partial imports. | 只导入仍选中的模组。简中已用“所选模组”。 / Only the selected mods are imported. The Chinese now says “selected mods”. |
 
-Both translations retain the scope stated in English for now. Feedback from other translators and maintainers after in-app checks is welcome.
+维护者已在程序中更新两处英文，并说明合并后会同步到翻译仓库的 `en.yml`。
+
+The maintainer updated both English strings in the app and will sync them to the translation repository’s `en.yml` after the merge.
 
 [返回 PR 正文](https://github.com/ramensoftware/windhawk-translate/pull/129) · [术语](../GLOSSARY.md) · [规范](../STYLE-GUIDE.md) · [理由](REVISION-REPORT.md) · [明细](CHANGELOG.md) · [核验](QA.md)
 

@@ -6,13 +6,13 @@
 
 [Back to PR](https://github.com/ramensoftware/windhawk-translate/pull/129) · [Glossary](../GLOSSARY.md) · [Style](../STYLE-GUIDE.md) · [Rationale](REVISION-REPORT.md) · [Changes](CHANGELOG.md) · [QA](QA.md)
 
-相对[基线](https://github.com/ramensoftware/windhawk-translate/tree/7fd5e1b9e5a491aa1de847cd217e4ae1106e30b9)，665 条中保留 322 条，修订 290 条，补译 53 条。下列 343 条按文件顺序排列。∅ 表示原译为空。剩余时间后缀保留开头的空格。
+相对[基线](https://github.com/ramensoftware/windhawk-translate/tree/7fd5e1b9e5a491aa1de847cd217e4ae1106e30b9)，原有 665 个键中，保留 320 条，修订 292 条，补译 53 条。另新增两条译者署名链接。下列 347 项按文件顺序排列。∅ 表示原译为空，— 表示基线没有该键。剩余时间后缀保留开头的空格。
 
-Of 665 [baseline entries](https://github.com/ramensoftware/windhawk-translate/tree/7fd5e1b9e5a491aa1de847cd217e4ae1106e30b9), 322 are unchanged, 290 revised and 53 newly translated. The 343 changes follow file order. ∅ marks an empty translation. The remaining-time suffix keeps its leading space.
+Of 665 [baseline entries](https://github.com/ramensoftware/windhawk-translate/tree/7fd5e1b9e5a491aa1de847cd217e4ae1106e30b9), 320 are unchanged, 292 revised and 53 newly translated. Two new translator credit links bring the list to 347 changes in file order. ∅ marks an empty translation and — marks a key absent from the baseline. The remaining-time suffix keeps its leading space.
 
-逐键表的英文来自上述基线。相对 PR #129 的已提交稿，这次改了其中 11 条，整体的修订、补译及保留数量不变。 [审阅后续](REVISION-REPORT.md#pr129-follow-up)
+逐键表保留英文基线。相对上一轮提交 `4eac7e2`，本轮修订四条已有译文，另按维护者建议新增两条署名链接。两处英文范围的变更见审阅后续。 [审阅后续](REVISION-REPORT.md#pr129-follow-up)
 
-The source column uses the English baseline linked above. This follow-up adjusts 11 of the strings already changed in the submitted PR. Counts for revised, filled and unchanged entries remain the same. [Review follow-up](REVISION-REPORT.md#pr129-follow-up)
+The source column retains the English baseline linked above. Relative to `4eac7e2`, this round revises four existing strings and adds the two credit links requested by the maintainer. The follow-up notes cover the two English scope changes. [Review follow-up](REVISION-REPORT.md#pr129-follow-up)
 
 | 分区 / Area | 修订 / Revised | 补译 / Filled | 保留 / Kept |
 |---|---:|---:|---:|
@@ -32,16 +32,16 @@ The source column uses the English baseline linked above. This follow-up adjusts
 | [选择与分组](#sec-14) / [Selection and groups](#sec-14) | 7 | 0 | 26 |
 | [搜索与首页](#sec-15) / [Search and home](#sec-15) | 7 | 1 | 11 |
 | [探索与筛选](#sec-16) / [Discovery and filters](#sec-16) | 6 | 4 | 8 |
-| [设置 · 常规](#sec-17) / [General settings](#sec-17) | 7 | 13 | 8 |
+| [设置 · 常规](#sec-17) / [General settings](#sec-17) | 8 | 13 | 7 |
 | [设置 · 高级](#sec-18) / [Advanced app settings](#sec-18) | 19 | 0 | 6 |
 | [设置 · 进程列表](#sec-19) / [Process lists](#sec-19) | 9 | 0 | 3 |
 | [备份与导出](#sec-20) / [Backup and export](#sec-20) | 7 | 1 | 15 |
 | [导入与还原](#sec-21) / [Import and restore](#sec-21) | 11 | 0 | 24 |
-| [关于与更新](#sec-22) / [About and updates](#sec-22) | 12 | 0 | 10 |
+| [关于与更新](#sec-22) / [About and updates](#sec-22) | 13 | 0 | 9 |
 | [安装与开发](#sec-23) / [Installation and development](#sec-23) | 7 | 4 | 11 |
 | [安全模式与编辑器](#sec-24) / [Safe mode and editor](#sec-24) | 9 | 0 | 10 |
 | [网站](#sec-25) / [Website](#sec-25) | 15 | 0 | 23 |
-| **合计 / Total** | **290** | **53** | **322** |
+| **基线合计 / Baseline total** | **292** | **53** | **320** |
 
 <a id="sec-1"></a>
 
@@ -424,6 +424,9 @@ The source column uses the English baseline linked above. This follow-up adjusts
 |---|---|---|
 | <a id="k443"></a>`app.settings.language.description`<br>`Select your preferred display language for Windhawk.` | `选择Windhawk首选的显示语言`<br>→ `选择 Windhawk 的显示语言。` | 分隔中文与程序名，便于辨认。<br>Separate the program name from the surrounding Chinese. |
 | <a id="k444"></a>`app.settings.language.contribute`<br>`<0>Contribute a new translation</0>.` | `<0>协助我们贡献您的翻译</0>.`<br>→ `<0>参与翻译</0>。` | 邀请新增语言和改进已有译文，并保留原有链接范围。<br>Invite both new languages and improvements to existing translations while keeping the link boundaries. |
+| <a id="k445"></a>`app.settings.language.credits`<br>`English translation by <0>John Smith</0>.` | `简体中文翻译由<0>Shifeng Zhao 和 Kevin Wang</0>提供。`<br>→ `简体中文翻译由 <0>Shifeng Zhao、Kevin Wang</0> 和 <1>Huaye Zhao</1> 提供，<2>keflag</2> 也作出了贡献。` | 保留原译者署名，并按维护者方案列入本次译者、感谢 keflag 的贡献。<br>Keep the original translators first and add the current translator and an acknowledgement for keflag, as agreed with the maintainer. |
+| <a id="k445-link1"></a>`app.settings.language.creditsLink1`<br>— | —<br>→ `mailto:zhaohuaye54@gmail.com` | 新增本次译者的联系链接。<br>Add the current translator’s contact link. |
+| <a id="k445-link2"></a>`app.settings.language.creditsLink2`<br>— | —<br>→ `https://github.com/keflag` | 为 keflag 使用维护者指定的 GitHub 主页链接。<br>Add the GitHub profile link for keflag, as specified by the maintainer. |
 | <a id="k448"></a>`app.settings.theme.description`<br>`Choose a light or dark color scheme, or follow the system setting.` | `选择浅色、深色主题，或跟随系统设置。`<br>→ `主题可设为“浅色”“深色”或“跟随系统”。` | 列出界面中的三个主题选项。<br>Use all three theme labels from the UI. |
 | <a id="k452"></a>`app.settings.updates.title`<br>`Check for updates` | `检查软件更新`<br>→ `检查更新` | 删除“软件”限定，检查还涵盖已安装模组。<br>Drop the software-only qualifier because the check includes installed mods. |
 | <a id="k453"></a>`app.settings.updates.description`<br>`Automatically check for and notify about new versions of Windhawk and installed mods.` | `定期检查最新版本的Windhawk和模组`<br>→ `自动检查 Windhawk 和已安装模组的更新，发现新版本时发出通知。` | 早期英文只说定期检查，新英文还写明自动通知，补回这项行为。<br>The older text described periodic checks. Restore automatic notifications introduced in the revised source. |
@@ -451,7 +454,7 @@ The source column uses the English baseline linked above. This follow-up adjusts
 
 | 键与英文 / Key and source | 原译 → 修订 / Before → after | 理由 / Rationale |
 |---|---|---|
-| <a id="k471"></a>`app.settings.hideTrayIcon.description`<br>`You will have to disable this option to exit Windhawk.` | `您必须禁用此选项才能退出Windhawk。`<br>→ `如需退出 Windhawk，请先关闭此选项。` | 先点明退出目的，再说明关闭选项。<br>State the goal of exiting before the required setting change. |
+| <a id="k471"></a>`app.settings.hideTrayIcon.description`<br>`You will have to disable this option to exit Windhawk.` | `您必须禁用此选项才能退出Windhawk。`<br>→ `如需从托盘退出 Windhawk，请先关闭此选项。` | 明确此限制只适用于从托盘退出。<br>Limit the instruction to exiting through the tray. |
 | <a id="k473"></a>`app.settings.alwaysCompileModsLocally.description`<br>`By default, Windhawk downloads precompiled mod binaries from the Windhawk server when available. Enable this option to always compile mods locally instead.` | `默认情况下，Windhawk 会在可用时从 Windhawk 服务器下载预编译的模组二进制文件。启用此选项以始终在本地编译模组。`<br>→ `默认情况下，如果 Windhawk 服务器上有模组的预编译二进制文件，Windhawk 就会下载该文件。开启后，所有模组都将在本地编译。` | 把“可用时”展开为服务器有预编译文件时。<br>Clarify that availability refers to precompiled files on the server. |
 | <a id="k474"></a>`app.settings.requireElevation.title`<br>`Require UAC elevation for running Windhawk` | `需要管理员权限（UAC）来运行Windhawk`<br>→ `启动 Windhawk 时要求通过 UAC 提升权限` | 将“需要管理员权限”具体为启动时要求 UAC 提权。<br>Replace “administrator rights required” with the requirement for UAC elevation at startup. |
 | <a id="k475"></a>`app.settings.requireElevation.description`<br>`Windhawk requires administrator rights, but for a single-user computer, getting the UAC prompt every time can be annoying, so Windhawk bypasses it. Enable this option to require UAC elevation for running Windhawk.` | `Windhawk需要管理员权限，但当您电脑只有一个账户时，每次都弹出用户账户控制（UAC）或许很影响您的正常使用，所以Windhawk选择绕过它。启用此选项可在运行Windhawk时要求用户账户控制（UAC）提升权限。`<br>→ `Windhawk 需要管理员权限才能运行。在单用户电脑上，每次启动时都弹出用户帐户控制（UAC）提示可能会造成打扰，因此 Windhawk 默认跳过该提示。开启此选项后，启动 Windhawk 时需通过 UAC 提升权限。` | 将“只有一个账户”改为“单用户电脑”，避免把使用环境写成账户数量条件。<br>Replace “only one account” with “single-user computer” to describe the usage context. |
@@ -515,7 +518,7 @@ The source column uses the English baseline linked above. This follow-up adjusts
 | 键与英文 / Key and source | 原译 → 修订 / Before → after | 理由 / Rationale |
 |---|---|---|
 | <a id="k537"></a>`app.settings.userData.import.trustTitle`<br>`Proceed with care` | `请谨慎继续`<br>→ `请谨慎操作` | 两处通用风险提示采用相同措辞。<br>Use the same general caution in both dialogs. |
-| <a id="k538"></a>`app.settings.userData.import.trustDescription`<br>`Importing installs and runs every mod in this file on your computer, just like installing them yourself. Malicious mods can damage your computer or violate your privacy, so only import files you trust.` | `导入会在你的电脑上安装并运行此文件中的所有模组，效果与手动安装相同。恶意模组可能损坏设备或侵犯隐私，请仅导入可信的文件。`<br>→ `导入时，文件中的所有模组都会在您的电脑上安装并运行，效果与手动安装相同。恶意模组可能会损坏电脑或侵犯您的隐私，请只导入您信任的文件。` | 统一使用“您”，明确提示面向当前用户。<br>Use consistent polite address for the current user. |
+| <a id="k538"></a>`app.settings.userData.import.trustDescription`<br>`Importing installs and runs every mod in this file on your computer, just like installing them yourself. Malicious mods can damage your computer or violate your privacy, so only import files you trust.` | `导入会在你的电脑上安装并运行此文件中的所有模组，效果与手动安装相同。恶意模组可能损坏设备或侵犯隐私，请仅导入可信的文件。`<br>→ `导入时，所选模组都会在您的电脑上安装并运行，效果与手动安装相同。恶意模组可能会损坏电脑或侵犯您的隐私，请只导入您信任的文件。` | 明确只有所选模组会安装并运行。<br>Specify that the import installs and runs the selected mods. |
 | <a id="k540"></a>`app.settings.userData.import.overwriteWarning_other`<br>`{{count}} selected mods are already installed and will be overwritten.` | `有 {{count}} 个所选模组已安装，导入时会覆盖这些模组。`<br>→ `所选模组中有 {{count}} 个已安装，导入时将覆盖这些模组。` | 先限定所选模组，再给出将覆盖的数量。<br>Give the selection scope before the overwrite count. |
 | <a id="k541"></a>`app.settings.userData.import.installedUnknownWarning`<br>`Couldn't check which mods are already installed, so some may be overwritten without warning.` | `无法检查哪些模组已安装，部分模组可能直接被覆盖。`<br>→ `无法检查哪些模组已安装，部分模组可能会在没有提示的情况下被覆盖。` | 明确可能在没有提示时覆盖。<br>Make the possibility of overwrite without warning explicit. |
 | <a id="k542"></a>`app.settings.userData.import.noPrecompiledTitle`<br>`Compile mods locally` | `在本机编译模组`<br>→ `在本地编译模组` | 与设置页统一使用“在本地编译”。<br>Match the local compilation wording in settings. |
@@ -537,6 +540,7 @@ The source column uses the English baseline linked above. This follow-up adjusts
 | <a id="k565"></a>`app.about.title`<br>`Windhawk v{{version}}` | `Windhawk版本{{version}}`<br>→ `Windhawk v{{version}}` | 恢复产品名后的版本前缀 v。<br>Restore the version prefix v after the product name. |
 | <a id="k566"></a>`app.about.beta`<br>`beta` | `beta版本`<br>→ `Beta 版` | 规范 Beta 标记的大小写与间距。<br>Standardize capitalization and spacing of the Beta label. |
 | <a id="k567"></a>`app.about.subtitle`<br>`The customization marketplace for Windows and programs` | `Windows 和程序的自定义插件市场`<br>→ `Windows 和应用程序的个性化市场` | 应用与网站统一称个性化市场，去掉额外的插件限定。<br>Align the app and website description as a customization marketplace without limiting it to plugins. |
+| <a id="k568"></a>`app.about.credit`<br>`By <0>{{author}}</0>` | `<0>{{author}}团队倾情巨献</0>`<br>→ `由 <0>{{author}}</0> 开发` | 采用中性开发署名，链接范围仅覆盖作者名。<br>Use a neutral developer credit and link only the author name. |
 | <a id="k569"></a>`app.about.update.title`<br>`An update is available` | `更新可用`<br>→ `有可用更新` | 采用自然的中文语序提示有可用更新。<br>Use natural Chinese word order for update availability. |
 | <a id="k570"></a>`app.about.update.subtitle`<br>`Consider updating Windhawk to get the latest features and bug fixes` | `更新Windhawk以获得最新功能和错误修复`<br>→ `建议更新 Windhawk，获取包含新功能和问题修复的最新版本` | 用建议语气说明更新的益处。<br>Describe the benefits of updating as a recommendation. |
 | <a id="k573"></a>`app.about.update.modal.downloading`<br>`Downloading update...` | `正在下载更新...`<br>→ `正在下载更新…` | 三个句点统一为紧凑的单个省略号。<br>Replace three periods with one compact ellipsis. |
