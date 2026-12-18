@@ -34,7 +34,9 @@ These conventions apply to the 2.0 Beta 1 Simplified Chinese revision. See the [
 | at least / at most | “不小于 / 不大于”包含边界值。 | Use 不小于 / 不大于 to include the endpoints. |
 | available | 交代可用的对象，如“如果 Windhawk 服务器上有模组的预编译二进制文件”。 | Identify what is available, e.g. “if the Windhawk server has precompiled binaries for the mod”. |
 | this mod / current user | “此模组”“当前用户”保留设置生效的范围。 | Retain 此模组 and 当前用户 to identify the affected mod or user. |
-| canceled after | “已处理”计进度，成功数另看结果。 | 已处理 counts processed items. Successes are reported separately. |
+| canceled after | “已处理”计进度，成功数另看结果。取消前所做的更改包括已写入的应用设置。 | 已处理 counts processed items. Successes are reported separately. Changes made before cancellation include app settings already applied. |
+| this version | 安装提示按当前页面标明是模组库版本还是外部版本，并写清替换方向。 | In installation prompts, identify the version shown on the current page by origin and state which version it replaces. |
+| might help | 用“可能有助于”，保留处理效果的不确定性。 | Use 可能有助于 to preserve uncertainty about whether a suggested action will help. |
 | Install only… | “除非……否则请勿安装”把选择交给安装者。 | “Unless… do not install” directs the person making the choice. |
 
 用上下文确认对象和词义。若需要额外说明前提、保证或例外，在[源文疑问](QA.md#source)中记录，供各语言共同处理。

@@ -6,13 +6,13 @@ This fork documents my Chinese localization work for [Windhawk](https://github.c
 
 ## Simplified Chinese / 简体中文
 
-[Upstream PR](https://github.com/ramensoftware/windhawk-translate/pull/129) · [Revised zh-CN.yml](https://github.com/Zhy54/Windhawk-Chinese-Localization/blob/c86da49858d7ef28ee0836e4bb41a7d6a96d9bc1/zh-CN.yml) · [Translation baseline](https://github.com/ramensoftware/windhawk-translate/tree/7fd5e1b9e5a491aa1de847cd217e4ae1106e30b9)
+[Upstream PR](https://github.com/ramensoftware/windhawk-translate/pull/129) · [Revised zh-CN.yml](zh-CN.yml) · [Translation baseline](https://github.com/ramensoftware/windhawk-translate/tree/7fd5e1b9e5a491aa1de847cd217e4ae1106e30b9)
 
-[上游 PR](https://github.com/ramensoftware/windhawk-translate/pull/129) · [修订后的 zh-CN.yml](https://github.com/Zhy54/Windhawk-Chinese-Localization/blob/c86da49858d7ef28ee0836e4bb41a7d6a96d9bc1/zh-CN.yml) · [翻译基线](https://github.com/ramensoftware/windhawk-translate/tree/7fd5e1b9e5a491aa1de847cd217e4ae1106e30b9)
+[上游 PR](https://github.com/ramensoftware/windhawk-translate/pull/129) · [修订后的 zh-CN.yml](zh-CN.yml) · [翻译基线](https://github.com/ramensoftware/windhawk-translate/tree/7fd5e1b9e5a491aa1de847cd217e4ae1106e30b9)
 
-Of 665 entries, 322 are unchanged, 290 revised and 53 newly translated. The revised file is on `zh-cn-overhaul`. The language files on `main` retain their upstream values.
+Of 665 entries, 322 are unchanged, 290 revised and 53 newly translated compared with the baseline. The `main` branch contains the latest file and supporting notes, including 11 wording updates after the PR review. [Review follow-up](docs/REVISION-REPORT.md#pr129-follow-up) · [PR #129 snapshot before this follow-up](https://github.com/Zhy54/Windhawk-Chinese-Localization/blob/c86da49858d7ef28ee0836e4bb41a7d6a96d9bc1/zh-CN.yml)
 
-共 665 条，保留 322 条，修订 290 条，补译 53 条。修订稿位于 `zh-cn-overhaul` 分支。`main` 分支的语言文件保留上游原文。
+相对基线，共 665 条，保留 322 条，修订 290 条，补译 53 条。`main` 上的最新版及配套说明包含 PR 审阅后的 11 条措辞更新。 [审阅后续](docs/REVISION-REPORT.md#pr129-follow-up) · [PR #129 本轮更新前的提交稿](https://github.com/Zhy54/Windhawk-Chinese-Localization/blob/c86da49858d7ef28ee0836e4bb41a7d6a96d9bc1/zh-CN.yml)
 
 | English | 中文 |
 |---|---|

@@ -24,6 +24,10 @@ I reviewed all 665 Chinese strings individually and checked selected controls ag
 | 访问键 / Access keys | 20 个字母均与英文一致。9 个预设控件分组内未发现冲突，实际同屏情况仍待测。 | All 20 letters match English. No conflicts within 9 predefined groups. Actual screen grouping still needs testing. |
 | 一致性 / Consistency | 比较 17 组文案，允许链接标签、访问键等外层格式有别，包括设置与网站的翻译入口。 | Compared 17 groups including the translation links in settings and on the website, allowing for wrappers such as tags and access keys. |
 
+与 PR #129 已提交稿相比，复核了 11 条措辞更新。键名、排序、占位符、标签和访问键均核对通过。下表按上游基线统计。 [审阅后续](REVISION-REPORT.md#pr129-follow-up)
+
+The follow-up changes wording in 11 strings compared with the submitted PR. Keys, order, placeholders, tags and access keys passed static checks. The table below uses the upstream baseline. [Review follow-up](REVISION-REPORT.md#pr129-follow-up)
+
 ### 变更分布 / Distribution
 
 | 区域 / Area | 原样 / Unchanged | 修订 / Revised | 补译 / Filled | 总数 / Total |
@@ -46,7 +50,8 @@ I reviewed all 665 Chinese strings individually and checked selected controls ag
 | 搜索 / Search | 在窄窗口和小字号下确认 `「/」` 清晰且未截断。按斜杠后焦点进入搜索框，提示切换。 | At narrow widths and small font sizes, verify that `「/」` is legible and unclipped. Pressing slash should focus the field and switch the hint. |
 | 快捷键 / Shortcuts | 分别测试已有值无法解析、开始记录失败、主动取消。仅开始记录失败时应引导手动输入。 | Test an unparseable saved value, failure to start capture and deliberate cancellation. Only failure to start capture should prompt manual input. |
 | 外部模组 / External mods | 连读显示开关、确认框和安装提示。核对换行、按钮、链接范围及“已验证”和“可信”的区别。 | Read the display switch, confirmation and install prompt together. Check wrapping, buttons, link boundaries and the distinction between verified and trusted. |
-| 导入 / Import | 用隔离数据核实已安装模组勾选项取备份值、未勾选项恢复默认值。中途取消，核对进度摘要和已完成的安装及覆盖是否仍然生效。 | With disposable data for an installed mod, verify checked parts take backup values and unchecked parts reset to defaults. Cancel partway through. Check the progress summary and verify that completed installs and overwrites still stand. |
+| 版本替换 / Version replacement | 分别从外部版本和模组库版本的页面打开安装对话框，核对替换方向和原有设置是否保留。 | Open the install dialog from the external and catalog versions in turn. Verify the replacement direction and that existing mod settings are kept. |
+| 导入 / Import | 用隔离数据核实已安装模组勾选项取备份值、未勾选项恢复默认值。中途取消，核对进度摘要、已写入的应用设置以及已完成的安装和覆盖是否仍然生效。 | With disposable data for an installed mod, verify checked parts take backup values and unchecked parts reset to defaults. Cancel partway through. Check the progress summary and verify that applied app settings, completed installs and overwrites still stand. |
 | 入口 / Links | 核对网站和应用的翻译入口同名，标签和标点各自正确。 | Verify matching translation link labels on the website and in the app, with correct tags and punctuation in each. |
 
 <a id="source"></a>

@@ -10,6 +10,7 @@
 
 Examples are grouped by reason. Each example includes the full English source and both Chinese translations, with English glosses explaining each translation. ∅ marks missing text.
 
+- [PR #129 审阅后续](#pr129-follow-up) / [PR #129 review follow-up](#pr129-follow-up)
 - [纠正页面用途](#r11) / [Correcting the screen’s purpose](#r11)
 - [纠正建议的对象与强度](#r15) / [Restoring the intended advice](#r15)
 - [纠正否定范围](#r422) / [Correcting the scope of negation](#r422)
@@ -32,6 +33,29 @@ Examples are grouped by reason. Each example includes the full English source an
 - [补齐缺失的风险提示](#r467) / [Supplying a missing warning](#r467)
 - [说明随回复提交的信息](#r166) / [Identifying what a reply includes](#r166)
 - [明确取消操作的影响](#r562) / [Clarifying the effect of cancellation](#r562)
+
+<a id="pr129-follow-up"></a>
+
+## PR #129 审阅后续 / PR #129 review follow-up
+
+相对已提交稿 `c86da49`，这次在本仓库的 `main` 分支更新 11 条。以下是维护者 m417z 明确的程序行为，以及根据 Claude 审阅所做的调整。 [维护者答复与 Claude 审阅](https://github.com/ramensoftware/windhawk-translate/pull/129#issuecomment-7839296127)
+
+This follow-up updates 11 strings on my `main` branch relative to the submitted revision `c86da49`. It records the behavior clarified by maintainer m417z and the changes made following the Claude review. [Maintainer reply and Claude review](https://github.com/ramensoftware/windhawk-translate/pull/129#issuecomment-7839296127)
+
+| 条目 / Strings | 中文 | English |
+|---|---|---|
+| [颜色](CHANGELOG.md#k269)与[路径](CHANGELOG.md#k270) / [Color](CHANGELOG.md#k269) and [path](CHANGELOG.md#k270) | 维护者将两条英文提示明确为“空字符串”，并说明冒号后留空会先得到 null。简中跟进为“空字符串”，报错已另行用引号显示收到的值。普通输入框仍写“留空”。 | The maintainer clarified both English hints to say “empty string” and noted that a blank value after the colon produces null first. Chinese now says “empty string”. The surrounding error quotes the received value. The regular fields still tell users to leave them blank. |
+| [取消导入](#r562) / [Canceling import](#r562) | 已应用的设置、已完成的安装和覆盖均包含在“取消前所做的更改”中。 | “Changes made before cancellation” covers app settings already applied and mod installs and overwrites already completed. |
+| [替换模组库版本](CHANGELOG.md#k349)和[替换外部版本](CHANGELOG.md#k351) / [Replacing the catalog version](CHANGELOG.md#k349) and [replacing the external version](CHANGELOG.md#k351) | 安装对话框中的 this version 指当前页面展示的版本。两条提示分别写清替换方向，都用“保留模组原有设置”。 | In the install dialog, “this version” is the one on the current page. The two prompts spell out opposite replacement directions and both say that existing mod settings are kept. |
+| [收起控件](CHANGELOG.md#k286)与[列表提示](CHANGELOG.md#k342) / [Collapse control](CHANGELOG.md#k286) and [list notice](CHANGELOG.md#k342) | 与其他控件统一用“收起”，并在模组不再列出的提示中点明是外部模组列表。 | Match the other collapse controls and name the external mods list in the delisting notice. |
+| [设置](CHANGELOG.md#k444)与[网站](CHANGELOG.md#k632) / [Settings](CHANGELOG.md#k444) and [website](CHANGELOG.md#k632) | 两处共用“参与翻译”，同时涵盖新增语言和修订现有译文。 | Both links invite users to contribute to translations, covering new languages and revisions. |
+| [官网介绍](CHANGELOG.md#k643)与[系统不稳定提示](CHANGELOG.md#k67) / [Website introduction](CHANGELOG.md#k643) and [instability notice](CHANGELOG.md#k67) | 介绍用“功能强大”描述模组。系统提示保留两处可能性，分别是故障原因和处理效果。 | The introduction describes mods as powerful. The system notice retains both qualifications, about the cause and about whether the suggested actions may help. |
+
+同时沿用此前的[未加载](https://github.com/ramensoftware/windhawk-translate/pull/129#discussion_r4954042640)和[随回复提交版本号](#r166)两处处理。维护者认可回复版本的简中写法，并保留英文。 [维护者答复](https://github.com/ramensoftware/windhawk-translate/pull/129#issuecomment-7839296127)
+
+The earlier [mod status](https://github.com/ramensoftware/windhawk-translate/pull/129#discussion_r4954042640) and [reply version](#r166) revisions still apply. The maintainer accepted the explicit Chinese reply wording and kept the English. [Maintainer reply](https://github.com/ramensoftware/windhawk-translate/pull/129#issuecomment-7839296127)
+
+[回目录](#index) · [Index](#index)
 
 <a id="r11"></a>
 
@@ -332,8 +356,8 @@ The corner brackets follow keflag’s notation in #116. They help distinguish th
 | 英文 / Source | `<0>Contribute a new translation</0>.` |
 | 原简中 / Before | `<0>协助我们贡献您的翻译</0>.` |
 | 原意英释 / Old meaning | Help us contribute your translation. |
-| 修订 / After | `<0>协助改进翻译</0>。` |
-| 新意英释 / New meaning | Help improve translations. |
+| 修订 / After | `<0>参与翻译</0>。` |
+| 新意英释 / New meaning | Contribute to translations. |
 
 英文强调新增译文。入口也提供改进现有翻译的途径，中文因此放宽了 new 的限制。网站使用相同邀请语。 [逐键对照](CHANGELOG.md#k444) · [Translation link](https://github.com/ramensoftware/windhawk/blob/929b711c063b7b976b3e1727bde30dd34823e68c/src/windhawk-frontend/apps/windhawk-frontend/src/app/panel/settings/Settings.tsx#L244-L254)
 
@@ -422,12 +446,12 @@ The old wording reads like an instruction. The form sends the version number wit
 | 英文 / Source | `The import was canceled after {{done}} of {{total}} mods. The rest were not imported. Anything already installed was kept.` |
 | 原简中 / Before | `导入在处理完 {{done}} 个模组后取消，共 {{total}} 个。其余模组未导入，已安装的内容予以保留。` |
 | 原意英释 / Old meaning | Import canceled after processing {{done}} of {{total}} mods. The rest were not imported. Already installed content was kept. |
-| 修订 / After | `导入已取消，已处理 {{done}} 个模组，共 {{total}} 个。其余模组未导入。导入中断不会撤销已完成的安装和覆盖操作。` |
-| 新意英释 / New meaning | Import canceled. Processed {{done}} of {{total}} mods. The rest were not imported. Stopping the import does not undo completed installations or overwrites. |
+| 修订 / After | `导入已取消，已处理 {{done}} 个模组，共 {{total}} 个。其余模组未导入。取消前所做的更改未撤销。` |
+| 新意英释 / New meaning | Import canceled. Processed {{done}} of {{total}} mods. The rest were not imported. Changes made before cancellation were not undone. |
 
-“已安装的内容予以保留”容易让人以为原有设置没有变动。导入可能覆盖已有模组的设置，因此译文明说取消不会撤销已完成的操作。进度用“已处理”，包括跳过和失败的项目。 [逐键对照](CHANGELOG.md#k562) · [ImportModal](https://github.com/ramensoftware/windhawk/blob/929b711c063b7b976b3e1727bde30dd34823e68c/src/windhawk-frontend/apps/windhawk-frontend/src/app/panel/settings/userData/ImportModal.tsx#L872-L895)
+导入先应用设置，再处理模组。取消前已写入的应用设置、已完成的安装和覆盖仍然生效。进度用“已处理”，包括跳过和失败的项目。 [逐键对照](CHANGELOG.md#k562) · [ImportModal](https://github.com/ramensoftware/windhawk/blob/929b711c063b7b976b3e1727bde30dd34823e68c/src/windhawk-frontend/apps/windhawk-frontend/src/app/panel/settings/userData/ImportModal.tsx#L872-L895)
 
-“Already installed content was kept” could suggest existing settings were untouched. Importing can overwrite a mod’s settings, so the translation spells out that cancellation does not undo completed operations. “Processed” includes skipped and failed items. [Change entry](CHANGELOG.md#k562) · [ImportModal](https://github.com/ramensoftware/windhawk/blob/929b711c063b7b976b3e1727bde30dd34823e68c/src/windhawk-frontend/apps/windhawk-frontend/src/app/panel/settings/userData/ImportModal.tsx#L872-L895)
+The import applies app settings before processing mods. Cancellation leaves the applied app settings and completed mod installs and overwrites in effect. “Processed” includes skipped and failed items. [Change entry](CHANGELOG.md#k562) · [ImportModal](https://github.com/ramensoftware/windhawk/blob/929b711c063b7b976b3e1727bde30dd34823e68c/src/windhawk-frontend/apps/windhawk-frontend/src/app/panel/settings/userData/ImportModal.tsx#L872-L895)
 
 [回目录](#index) · [Index](#index)
 
