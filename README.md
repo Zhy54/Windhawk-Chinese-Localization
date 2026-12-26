@@ -1,8 +1,16 @@
 # Windhawk Chinese Localization / Windhawk 中文本地化
 
-This fork documents my Chinese localization work for [Windhawk](https://github.com/ramensoftware/windhawk). The current review covers Simplified Chinese for Windhawk 2.0 Beta 1.
+This fork documents my work on the Simplified and Traditional Chinese translations of [Windhawk](https://github.com/ramensoftware/windhawk) 2.0 Beta 1.
 
-本仓库记录我参与的 [Windhawk](https://github.com/ramensoftware/windhawk) 中文本地化工作。本次审校范围为 Windhawk 2.0 Beta 1 的简体中文。
+本仓库记录我参与的 [Windhawk](https://github.com/ramensoftware/windhawk) 2.0 Beta 1 简体中文和繁体中文本地化工作。
+
+## Traditional Chinese (Taiwan) / 繁體中文（台灣）
+
+[PR #132](https://github.com/ramensoftware/windhawk-translate/pull/132) · [Glossary / 術語表](doc4cht/GLOSSARY.md) · [Style guide / 翻譯指引](doc4cht/STYLE-GUIDE.md)
+
+The glossary compares the English, Traditional Chinese and Simplified Chinese strings. The style guide covers wording, names and formatting in the Taiwan interface.
+
+術語表並列英文原文、繁中和簡中譯文。翻譯指引說明台灣版介面的用語、專名與格式。
 
 ## Simplified Chinese / 简体中文
 
