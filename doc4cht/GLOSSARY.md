@@ -40,9 +40,9 @@ Use 捷徑 for desktop shortcuts and 快速鍵 for keyboard shortcuts. Both Home
 
 ## Windhawk 功能與模組來源 / Windhawk features and mod sources
 
-來源篩選器並列「模組庫」和「外部」。英文寫出 external mods 時，才用完整的「外部模組」。Fork 在這裡是建立模組副本。
+來源篩選器並列「模組庫」和「外部模組」。備份中的來源標籤是「本機」和「外部」。兩處的英文都是 External，用法見[翻譯指引](STYLE-GUIDE.md#context)。Fork 在這裡是建立模組副本。
 
-The source filter pairs 模組庫 with 外部. Use 外部模組 when the source says “external mods”. Fork creates a copy of a mod.
+The source filter pairs 模組庫 with 外部模組. Backup labels pair 本機 with 外部. Fork creates a copy of a mod.
 
 | English | 繁體中文（台灣） | 简体中文 |
 |---|---|---|
@@ -50,7 +50,8 @@ The source filter pairs 模組庫 with 外部. Use 外部模組 when the source 
 | `Mod author` | `模組作者` | `模组作者` |
 | `Mod identifier` | `模組識別碼` | `模组 ID` |
 | `Catalog` | `模組庫` | `模组库` |
-| `External` | `外部` | `外部模组` |
+| `External` | `外部模組` | `外部模组` |
+| `External` | `外部` | `外部` |
 | `Show external mods` | `顯示外部模組` | `显示外部模组` |
 | `Fork` | `建立副本` | `创建副本` |
 | `Remove mod` | `移除模組` | `移除模组` |

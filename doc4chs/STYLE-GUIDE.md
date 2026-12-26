@@ -10,6 +10,7 @@ These conventions apply to the 2.0 Beta 1 Simplified Chinese revision. See the [
 
 - [1　判断文本出现的位置](#s1) / [Identifying the UI context](#s1)
 - [2　条件、范围与语气](#s2) / [Conditions, scope and tone](#s2)
+- [简繁对照时保留的译法](#context) / [Wording to retain across locales](#context)
 - [3　称呼、句式与标点](#s3) / [Address, sentences and punctuation](#s3)
 - [4　间距与专名](#s4) / [Spacing and names](#s4)
 - [5　访问键和文件格式](#s5) / [Access keys and file format](#s5)
@@ -42,6 +43,43 @@ These conventions apply to the 2.0 Beta 1 Simplified Chinese revision. See the [
 用上下文确认对象和词义。若需要额外说明前提、保证或例外，在[源文疑问](PR_129/QA.md#source)中记录，供各语言共同处理。
 
 Use context to resolve references and word senses. Record any extra prerequisite, guarantee or exception in [source questions](PR_129/QA.md#source) for consideration across languages.
+
+<a id="context"></a>
+
+## 简繁对照时保留的译法 / Wording to retain across locales
+
+本轮繁中以 [#129 审阅通过的简中稿](https://github.com/Zhy54/Windhawk-Chinese-Localization/blob/003950911ca35fbeddbf620fb0736daadd607a88/zh-CN.yml)为对照。中文把英文被动句改成主动句时，可以点明确定的执行者。指代容易混淆时，也可以写出已有的对象或操作结果。保留的前提是意思准确、不会误导，篇幅与原句相近。键名和注释只帮助判断语境。
+
+For zh-TW, start with the reviewed zh-CN text in #129. Chinese may name a known actor, resolve a reference or state an established consequence when this keeps the text concise and preserves the user's understanding of the action.
+
+[维护者回复及所附 Claude 审阅](https://github.com/ramensoftware/windhawk-translate/pull/129#issuecomment-7839296127)和[修订说明](https://github.com/ramensoftware/windhawk-translate/pull/129#issuecomment-7844334608)记录了以下取舍。编号按 2.0 Beta 1 排列，后续版本按键名定位。
+
+| 条目与英文线索 | 保留的理由 | Rationale |
+|---|---|---|
+| 342 · `external.unlisted` | “已不在外部模组列表中”说明从哪个列表移除。只写“列表”可能让人误以为已安装的模组消失了。它仍会运行。 | The external list is the one that lost the entry. The installed mod still runs. |
+| 349、351 · `replaceCatalogNote`、`replaceExternalNote` | 用“外部版本”和“模组库版本”点明 `this version`。前者在 349 替换后者，351 的方向相反。安装窗口里没有选版本这一步。 | Name the incoming version. In 349 the external version replaces the catalog version. In 351 the reverse happens. |
+| 444、632 · `Contribute a new translation` | “参与翻译”同时涵盖新增语言和改进旧译。两处都通往同一个翻译仓库。 | Both links accept new languages and improvements to existing translations. |
+| 643 · `Sophisticated mods` | “功能强大的模组”保留赞许语气。“功能复杂”容易让人误以为用起来复杂，与本节强调的易用性冲突。 | Preserve the praise for capable mods without suggesting they are hard to use. |
+| 166 · `reply.version` | 回复发布后会显示版本号，维护者确认可用“回复将附带当前安装的版本号”。 | The maintainer confirmed that the posted reply displays the installed version. |
+| 146、234、366 | “获票最多”按有帮助的票数排序。快捷键提示针对无法解析的存储值。批量更新的“问题”指有模组更新失败。 | The review checked the vote order, stored shortcut format and batch update failure state against the code. |
+
+维护者另行[澄清了托盘退出和导入范围](https://github.com/ramensoftware/windhawk-translate/pull/129#issuecomment-7845877300)。471 的“从托盘退出”和 538 的“所选模组”决定提示的适用范围。对照旧英文时也应保留。
+
+The maintainer clarified that 471 concerns exiting from the tray and 538 concerns only the selected mods. Keep both limits even when checking against the earlier English snapshot.
+
+以下是本项目的中文表达选择。上游审阅没有逐条指定这些写法。
+
+| 用途 | 简中用法 | Project convention |
+|---|---|---|
+| 015、330–331 · 安装与用户配置 | “此电脑上”交代已安装的位置。复制配置、重新加载模组的执行者都是 Windhawk，写出主语使主动句更顺。 | The computer is where the version is installed. Windhawk copies the configuration and reloads the mod. |
+| 303、393、407、436 · 单独出现的标签 | “更新记录”“分组”“搜索框”“外部模组”标明标签指向的对象。393 作为菜单按钮的辅助功能名称，可保留“分组”以说明名称变量的含义。 | The labels identify what they refer to. The group menu's accessible name can identify the group even when read alone. |
+| 321、506、428 · 自动处理和排序 | 无效字符由程序移除，无须另行操作。排序中的“最新发布”与“最近更新”区分首发和更新。 | Keep automatic removal and the distinction between publication and update dates while those behaviors hold. |
+| 461、463、520、531–532、540 · 开关和导入 | “开启后”说明开关效果。“已提交”指正在等待审核的模组。导入选项写出来源和动作，覆盖警告点明导入时机。 | The switch reveals developer actions. Pending mods have been submitted. Import labels identify the source and the action, and the warning identifies when replacement occurs. |
+| 634 · `Get involved` | 官网首页的“参与社区”指下方的 Discord 和 GitHub Discussions 入口。 | The heading introduces community links on the website. |
+
+严格复核时先按键名查看原文、旧译和这里的理由。原文、界面行为和指代未变时，保留已核实的写法。原文有改动，或同一句移到另一处时，重新核对作用对象、条件、范围、责任和后果。原有依据不再成立时再修订。不得据此推断新的保证或操作步骤。
+
+During a strict review, check the key and its rationale before shortening the translation. Revisit the decision when the source, location or behavior changes. Recheck the affected object, conditions, scope, responsibility and outcome.
 
 <a id="s3"></a>
 
